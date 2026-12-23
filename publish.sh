@@ -17,9 +17,13 @@ NAME=$(sed -n "s/^application-label:'\(.*\)'$/\1/p" <<<"$INFO")
 NOTES=""
 if [ -n "$NOTES_FILE" ] && [ -f "$NOTES_FILE" ]; then NOTES=$(head -c 4000 "$NOTES_FILE"); fi
 
-TAG="$ID-v$VER-$CODE"
+[ -n "$VER" ] && [ -n "$CODE" ] || { echo "::error::Không đọc được phiên bản từ APK"; exit 1; }
+# Tên phiên bản có thể chứa dấu cách, ngoặc... nên làm sạch trước khi đặt tag
+SAFE=$(printf '%s' "$VER" | LC_ALL=C tr -cs 'A-Za-z0-9._' '-' | sed 's/^[-.]*//; s/[-.]*$//; s/\.\.*/./g')
+TAG="$ID-v$SAFE-$CODE"
+echo "Phiên bản: '$VER' ($CODE), tag: $TAG"
 WORK=$(mktemp -d)
-FILE="$WORK/$ID-$VER-$CODE.apk"
+FILE="$WORK/$ID-$SAFE-$CODE.apk"
 cp "$SRC" "$FILE"
 SHA=$(sha256sum "$FILE" | cut -d' ' -f1)
 
