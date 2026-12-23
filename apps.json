@@ -31,16 +31,6 @@
       "notes": "- Cập nhật OTA lấy trực tiếp từ kho chung VietAppManager."
     },
     {
-      "id": "vietoffice",
-      "name": "VietOffice by HuyArs",
-      "package": "com.vietoffice.app",
-      "versionCode": 90,
-      "versionName": "9.2",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietoffice-v9.2-90/vietoffice-9.2-90.apk",
-      "sha256": "86a858bd29c2bef796b3631d15163d8fc7f6efdaa0eb55a9c10be6103075bbb0",
-      "notes": ""
-    },
-    {
       "id": "vietgooners",
       "name": "VietGooners by HuyArs",
       "package": "com.vietgooners.app",
@@ -59,6 +49,16 @@
       "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietlunar-v4.2-42/vietlunar-4.2-42.apk",
       "sha256": "d92cf8191c8e135da3b18a6324f07475ff4a1108f8afe966825be2e806c90b23",
       "notes": "- Sửa lỗi không hiện changelog trong VietApps.\n- Sửa lỗi mất mạng khi mở app thì 12 giờ sau mới tự kiểm tra cập nhật lại."
+    },
+    {
+      "id": "vietoffice",
+      "name": "VietOffice by HuyArs",
+      "package": "com.vietoffice.app",
+      "versionCode": 91,
+      "versionName": "9.3",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietoffice-v9.3-91/vietoffice-9.3-91.apk",
+      "sha256": "fedac690cf504bac3f49fda0175ceff5afaf0399b0a53cfad882fef0fb65bae8",
+      "notes": "- Cập nhật lên phiên bản 9.3."
     }
   ]
 }
