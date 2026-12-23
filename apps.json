@@ -1,16 +1,6 @@
 {
   "apps": [
     {
-      "id": "vietkey",
-      "name": "VietKey by HuyArs",
-      "package": "com.vikey.keyboard",
-      "versionCode": 163,
-      "versionName": "2.5 (build 163)",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietkey-v2.5-build-163-163/vietkey-2.5-build-163-163.apk",
-      "sha256": "1e96330328a338baf72493a270ee8b64ce083a3155ef916542993a543f9fafd9",
-      "notes": "- Đổi icon app mới, đồng bộ với bộ app Viet của HuyArs (VietLunar, VietTube, VietOffice), hiển thị tràn viền.\n- Logo trong màn hình Cài đặt và Giới thiệu đổi theo icon mới.\n\n\n---\nBản dựng tự động: build 163, commit 7fc612f."
-    },
-    {
       "id": "vietlunar",
       "name": "VietLunar by HuyArs",
       "package": "vn.huy.amlich",
@@ -49,6 +39,16 @@
       "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietappmanager-v1.0-1/vietappmanager-1.0-1.apk",
       "sha256": "618ea9a18fd8c3d398131bc3a336e7b15a067caffd27cd4ef6670cc173ccb481",
       "notes": "- Bản đầu tiên: xem, tải, cài và cập nhật các app Viet."
+    },
+    {
+      "id": "vietkey",
+      "name": "VietKey by HuyArs",
+      "package": "com.vikey.keyboard",
+      "versionCode": 165,
+      "versionName": "2.6 (build 165)",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietkey-v2.6-build-165-165/vietkey-2.6-build-165-165.apk",
+      "sha256": "b17f842cad3956b57189357784aa9e1f6bd96e66228957912ef5cca4e2883936",
+      "notes": "- Cập nhật OTA lấy trực tiếp từ kho VietAppManager, không cần token GitHub.\n- Bỏ mục cấu hình Token; token đã lưu trên máy được xóa.\n\n\n---\nBản dựng tự động: build 165, commit aed277b."
     }
   ]
 }
