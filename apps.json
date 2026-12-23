@@ -44,11 +44,11 @@
       "id": "vietappmanager",
       "name": "VietApps by HuyArs",
       "package": "com.huyars.vietappmanager",
-      "versionCode": 4,
-      "versionName": "3.0",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietappmanager-v3.0-4/vietappmanager-3.0-4.apk",
-      "sha256": "74dcf03505ad3a4798a0b1074295526dd525e08c89bec220956af06971ceb20e",
-      "notes": "- Đổi tên thành VietApps by HuyArs, thêm giới thiệu dự án và thông tin tác giả.\n- Hiện changelog dưới từng ứng dụng (chạm để xem hết).\n- Tự làm mới khi mở app, thông báo khi có bản cập nhật.\n- Icon bo góc, giao diện thoáng hơn."
+      "versionCode": 6,
+      "versionName": "3.2",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietappmanager-v3.2-6/vietappmanager-3.2-6.apk",
+      "sha256": "226533e61bb2455ded180618092ba277defda7bf4d222cfd0417a12279e19f81",
+      "notes": "- Changelog hiện đầy đủ dưới từng ứng dụng."
     }
   ]
 }
