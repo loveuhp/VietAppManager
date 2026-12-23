@@ -42,13 +42,13 @@
     },
     {
       "id": "vietappmanager",
-      "name": "VietAppManager",
+      "name": "VietApps by HuyArs",
       "package": "com.huyars.vietappmanager",
-      "versionCode": 3,
-      "versionName": "2.1",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietappmanager-v2.1-3/vietappmanager-2.1-3.apk",
-      "sha256": "451f8412fd360c6d1a89f4ed3bd8015b449bc9d32b5f353ad218c078132a2321",
-      "notes": "- Icon mới đồng bộ với bộ app Viet, tiêu đề có icon.\n- VietAppManager đứng đầu danh sách, danh sách gọn hơn."
+      "versionCode": 4,
+      "versionName": "3.0",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietappmanager-v3.0-4/vietappmanager-3.0-4.apk",
+      "sha256": "74dcf03505ad3a4798a0b1074295526dd525e08c89bec220956af06971ceb20e",
+      "notes": "- Đổi tên thành VietApps by HuyArs, thêm giới thiệu dự án và thông tin tác giả.\n- Hiện changelog dưới từng ứng dụng (chạm để xem hết).\n- Tự làm mới khi mở app, thông báo khi có bản cập nhật.\n- Icon bo góc, giao diện thoáng hơn."
     }
   ]
 }
