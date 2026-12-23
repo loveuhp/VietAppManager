@@ -1,16 +1,6 @@
 {
   "apps": [
     {
-      "id": "vietoffice",
-      "name": "VietOffice by HuyArs",
-      "package": "com.vietoffice.app",
-      "versionCode": 87,
-      "versionName": "8.6",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietoffice-v8.6-87/vietoffice-8.6-87.apk",
-      "sha256": "a5f89fbcae73f1b343a58240954d096c2dcd08d59b5b2e06b7dbbcd17c6306c8",
-      "notes": ""
-    },
-    {
       "id": "vietkey",
       "name": "VietKey by HuyArs",
       "package": "com.vikey.keyboard",
@@ -49,6 +39,16 @@
       "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v2.0-build-283-283/viethub-2.0-build-283-283.apk",
       "sha256": "74c18af034167c421f703ddf15377ffcea8cf6f479c494c114de3a8b255c3f53",
       "notes": "- Cập nhật OTA lấy trực tiếp từ kho chung VietAppManager."
+    },
+    {
+      "id": "vietoffice",
+      "name": "VietOffice by HuyArs",
+      "package": "com.vietoffice.app",
+      "versionCode": 88,
+      "versionName": "9.0",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietoffice-v9.0-88/vietoffice-9.0-88.apk",
+      "sha256": "66cbcbdc3f0bca1c342fcc4df4ab0d3e269ae3b669c206bf0149aa1799755ced",
+      "notes": ""
     }
   ]
 }
