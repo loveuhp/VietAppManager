@@ -21,16 +21,6 @@
       "notes": "- Changelog hiện đầy đủ dưới từng ứng dụng."
     },
     {
-      "id": "vietlunar",
-      "name": "VietLunar by HuyArs",
-      "package": "vn.huy.amlich",
-      "versionCode": 40,
-      "versionName": "4.0",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietlunar-v4.0-40/vietlunar-4.0-40.apk",
-      "sha256": "5eca47bb3cd36dacc1a8e2440ff3d5c2bc5671ee7da5102ab182719ddb5dc621",
-      "notes": ""
-    },
-    {
       "id": "viethub",
       "name": "VietHub by HuyArs",
       "package": "com.vikey.hub",
@@ -48,6 +38,16 @@
       "versionName": "9.1",
       "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietoffice-v9.1-89/vietoffice-9.1-89.apk",
       "sha256": "3bd8d0832426eabe7f04301364ca796824016f681f91b0e663d439b79e4554b5",
+      "notes": ""
+    },
+    {
+      "id": "vietlunar",
+      "name": "VietLunar by HuyArs",
+      "package": "vn.huy.amlich",
+      "versionCode": 41,
+      "versionName": "4.1",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietlunar-v4.1-41/vietlunar-4.1-41.apk",
+      "sha256": "75cbc68dd124d098a90eeea5dfb92c7ee33a8d18dba4ad15a381a9ed58076e96",
       "notes": ""
     }
   ]
