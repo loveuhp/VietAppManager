@@ -31,16 +31,6 @@
       "notes": "- Cập nhật OTA lấy trực tiếp từ kho chung VietAppManager."
     },
     {
-      "id": "vietgooners",
-      "name": "VietGooners by HuyArs",
-      "package": "com.vietgooners.app",
-      "versionCode": 3,
-      "versionName": "1.2",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietgooners-v1.2-3/vietgooners-1.2-3.apk",
-      "sha256": "e187876016ed7bd6178e4f04b271a0075120c6ed5954a76df2959613756c7f21",
-      "notes": ""
-    },
-    {
       "id": "vietlunar",
       "name": "VietLunar by HuyArs",
       "package": "vn.huy.amlich",
@@ -59,6 +49,16 @@
       "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietoffice-v9.3-91/vietoffice-9.3-91.apk",
       "sha256": "fedac690cf504bac3f49fda0175ceff5afaf0399b0a53cfad882fef0fb65bae8",
       "notes": "- Cập nhật lên phiên bản 9.3."
+    },
+    {
+      "id": "vietgooners",
+      "name": "VietGooners by HuyArs",
+      "package": "com.vietgooners.app",
+      "versionCode": 4,
+      "versionName": "1.3",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietgooners-v1.3-4/vietgooners-1.3-4.apk",
+      "sha256": "52d7315642de94e3ab3b0d81999bdde8685077e552d0b160e4113f8094f428a9",
+      "notes": "- Cập nhật lên phiên bản 1.3."
     }
   ]
 }
