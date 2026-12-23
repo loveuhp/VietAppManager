@@ -11,16 +11,6 @@
       "notes": ""
     },
     {
-      "id": "viethub",
-      "name": "VietHub by HuyArs",
-      "package": "com.vikey.hub",
-      "versionCode": 282,
-      "versionName": "1.282 (build 282)",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v1.282-build-282-282/viethub-1.282-build-282-282.apk",
-      "sha256": "b56e7a754dc32dfb68dc6236bdac74beadc33b4419b6dd1c7c9c7d23fb690ff4",
-      "notes": "- Cập nhật mã nguồn từ VietHub-v1_281.zip."
-    },
-    {
       "id": "vietkey",
       "name": "VietKey by HuyArs",
       "package": "com.vikey.keyboard",
@@ -49,6 +39,16 @@
       "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietlunar-v4.0-40/vietlunar-4.0-40.apk",
       "sha256": "5eca47bb3cd36dacc1a8e2440ff3d5c2bc5671ee7da5102ab182719ddb5dc621",
       "notes": ""
+    },
+    {
+      "id": "viethub",
+      "name": "VietHub by HuyArs",
+      "package": "com.vikey.hub",
+      "versionCode": 283,
+      "versionName": "2.0 (build 283)",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v2.0-build-283-283/viethub-2.0-build-283-283.apk",
+      "sha256": "74c18af034167c421f703ddf15377ffcea8cf6f479c494c114de3a8b255c3f53",
+      "notes": "- Cập nhật OTA lấy trực tiếp từ kho chung VietAppManager."
     }
   ]
 }
