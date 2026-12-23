@@ -17,6 +17,9 @@ NAME=$(sed -n "s/^application-label:'\(.*\)'$/\1/p" <<<"$INFO")
 NOTES=""
 if [ -n "$NOTES_FILE" ] && [ -f "$NOTES_FILE" ]; then NOTES=$(head -c 4000 "$NOTES_FILE"); fi
 
+# Không có ghi chú thì vẫn hiện một dòng mặc định
+[ -n "${NOTES//[[:space:]]/}" ] || NOTES="- Cập nhật lên phiên bản $VER."
+
 [ -n "$VER" ] && [ -n "$CODE" ] || { echo "::error::Không đọc được phiên bản từ APK"; exit 1; }
 # Tên phiên bản có thể chứa dấu cách, ngoặc... nên làm sạch trước khi đặt tag
 SAFE=$(printf '%s' "$VER" | LC_ALL=C tr -cs 'A-Za-z0-9._' '-' | sed 's/^[-.]*//; s/[-.]*$//; s/\.\.*/./g')
