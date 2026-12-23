@@ -44,11 +44,11 @@
       "id": "vietappmanager",
       "name": "VietAppManager",
       "package": "com.huyars.vietappmanager",
-      "versionCode": 2,
-      "versionName": "2.0",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietappmanager-v2.0-2/vietappmanager-2.0-2.apk",
-      "sha256": "e3458e6e97c1b864884e759fb8543b3fa4c1cb7500343a16d75d2a1e12cdaef1",
-      "notes": "- Giao diện Material mới, có chế độ tối.\n- Hiện icon của từng app, thanh tiến độ khi tải, nút gọn đẹp hơn."
+      "versionCode": 3,
+      "versionName": "2.1",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietappmanager-v2.1-3/vietappmanager-2.1-3.apk",
+      "sha256": "451f8412fd360c6d1a89f4ed3bd8015b449bc9d32b5f353ad218c078132a2321",
+      "notes": "- Icon mới đồng bộ với bộ app Viet, tiêu đề có icon.\n- VietAppManager đứng đầu danh sách, danh sách gọn hơn."
     }
   ]
 }
