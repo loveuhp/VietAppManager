@@ -39,6 +39,16 @@
       "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v1.282-build-282-282/viethub-1.282-build-282-282.apk",
       "sha256": "b56e7a754dc32dfb68dc6236bdac74beadc33b4419b6dd1c7c9c7d23fb690ff4",
       "notes": "- Cập nhật mã nguồn từ VietHub-v1_281.zip."
+    },
+    {
+      "id": "vietappmanager",
+      "name": "VietAppManager",
+      "package": "com.huyars.vietappmanager",
+      "versionCode": 1,
+      "versionName": "1.0",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietappmanager-v1.0-1/vietappmanager-1.0-1.apk",
+      "sha256": "618ea9a18fd8c3d398131bc3a336e7b15a067caffd27cd4ef6670cc173ccb481",
+      "notes": "- Bản đầu tiên: xem, tải, cài và cập nhật các app Viet."
     }
   ]
 }
