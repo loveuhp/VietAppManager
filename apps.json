@@ -9,6 +9,16 @@
       "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietkey-v2.5-build-163-163/vietkey-2.5-build-163-163.apk",
       "sha256": "1e96330328a338baf72493a270ee8b64ce083a3155ef916542993a543f9fafd9",
       "notes": "- Đổi icon app mới, đồng bộ với bộ app Viet của HuyArs (VietLunar, VietTube, VietOffice), hiển thị tràn viền.\n- Logo trong màn hình Cài đặt và Giới thiệu đổi theo icon mới.\n\n\n---\nBản dựng tự động: build 163, commit 7fc612f."
+    },
+    {
+      "id": "vietlunar",
+      "name": "VietLunar by HuyArs",
+      "package": "vn.huy.amlich",
+      "versionCode": 39,
+      "versionName": "3.18",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietlunar-v3.18-39/vietlunar-3.18-39.apk",
+      "sha256": "dc73c025bc3336539a7db7943cecb98d45283557891532b85270d0965282c21a",
+      "notes": ""
     }
   ]
 }
