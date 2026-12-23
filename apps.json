@@ -19,6 +19,16 @@
       "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietlunar-v3.18-39/vietlunar-3.18-39.apk",
       "sha256": "dc73c025bc3336539a7db7943cecb98d45283557891532b85270d0965282c21a",
       "notes": ""
+    },
+    {
+      "id": "vietoffice",
+      "name": "VietOffice by HuyArs",
+      "package": "com.vietoffice.app",
+      "versionCode": 87,
+      "versionName": "8.6",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietoffice-v8.6-87/vietoffice-8.6-87.apk",
+      "sha256": "a5f89fbcae73f1b343a58240954d096c2dcd08d59b5b2e06b7dbbcd17c6306c8",
+      "notes": ""
     }
   ]
 }
