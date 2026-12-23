@@ -29,6 +29,16 @@
       "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietoffice-v8.6-87/vietoffice-8.6-87.apk",
       "sha256": "a5f89fbcae73f1b343a58240954d096c2dcd08d59b5b2e06b7dbbcd17c6306c8",
       "notes": ""
+    },
+    {
+      "id": "viethub",
+      "name": "VietHub by HuyArs",
+      "package": "com.vikey.hub",
+      "versionCode": 282,
+      "versionName": "1.282 (build 282)",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v1.282-build-282-282/viethub-1.282-build-282-282.apk",
+      "sha256": "b56e7a754dc32dfb68dc6236bdac74beadc33b4419b6dd1c7c9c7d23fb690ff4",
+      "notes": "- Cập nhật mã nguồn từ VietHub-v1_281.zip."
     }
   ]
 }
