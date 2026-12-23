@@ -54,11 +54,11 @@
       "id": "vietlunar",
       "name": "VietLunar by HuyArs",
       "package": "vn.huy.amlich",
-      "versionCode": 41,
-      "versionName": "4.1",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietlunar-v4.1-41/vietlunar-4.1-41.apk",
-      "sha256": "35a0d7384f09f72fa6de4c6de2106531c89330bb7139d72a09b05970a68a988a",
-      "notes": "- Cập nhật lên phiên bản 4.1."
+      "versionCode": 42,
+      "versionName": "4.2",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietlunar-v4.2-42/vietlunar-4.2-42.apk",
+      "sha256": "d92cf8191c8e135da3b18a6324f07475ff4a1108f8afe966825be2e806c90b23",
+      "notes": "- Sửa lỗi không hiện changelog trong VietApps.\n- Sửa lỗi mất mạng khi mở app thì 12 giờ sau mới tự kiểm tra cập nhật lại."
     }
   ]
 }
