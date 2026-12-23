@@ -49,6 +49,16 @@
       "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietoffice-v9.2-90/vietoffice-9.2-90.apk",
       "sha256": "86a858bd29c2bef796b3631d15163d8fc7f6efdaa0eb55a9c10be6103075bbb0",
       "notes": ""
+    },
+    {
+      "id": "vietgooners",
+      "name": "VietGooners by HuyArs",
+      "package": "com.vietgooners.app",
+      "versionCode": 1,
+      "versionName": "1.0",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietgooners-v1.0-1/vietgooners-1.0-1.apk",
+      "sha256": "2d08593e0f447a25558f29c9ec1cd715fadcc15cca0405e2fc019c0fd3f337b0",
+      "notes": ""
     }
   ]
 }
