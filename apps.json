@@ -54,11 +54,11 @@
       "id": "vietgooners",
       "name": "VietGooners by HuyArs",
       "package": "com.vietgooners.app",
-      "versionCode": 16,
-      "versionName": "4.3",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietgooners-v4.3-16/vietgooners-4.3-16.apk",
-      "sha256": "8fe5f3090f40471b0d9ab77136fb453ca4d51706331c777ff0eaded0aa512423",
-      "notes": "- Cập nhật lên phiên bản 4.3."
+      "versionCode": 17,
+      "versionName": "4.4",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietgooners-v4.4-17/vietgooners-4.4-17.apk",
+      "sha256": "4d559173fc0f2baf7e68c7327beb198c0cd90575d335b5c486cfe7bce256a933",
+      "notes": "- Cập nhật lên phiên bản 4.4."
     }
   ]
 }
