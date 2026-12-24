@@ -41,16 +41,6 @@
       "notes": "- Cập nhật lên phiên bản 9.3."
     },
     {
-      "id": "vietkey",
-      "name": "VietKey by HuyArs",
-      "package": "com.vikey.keyboard",
-      "versionCode": 166,
-      "versionName": "3.0 (build 166)",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietkey-v3.0-build-166-166/vietkey-3.0-build-166-166.apk",
-      "sha256": "7a089e9f1ea364add06871c426bac3021205a978a2294dbddd092f53986ad8ab",
-      "notes": "VietKey · build 166\n- Giọng nói: chế độ Tự động ưu tiên dịch vụ nhận diện của Google, lỗi thì quay về dịch vụ của máy.\n- Giọng nói: gợi ý tên riêng đã học, hãng xe, địa danh (Android 13+).\n- Giọng nói: cho ngắt nghỉ lâu hơn để đỡ bị cắt câu.\n- Sửa mất chữ khi dịch vụ không trả kết quả cuối; tránh lặp chữ ở ô gõ trực tiếp.\n\n---\nBản dựng tự động: build 166, commit 227afd2."
-    },
-    {
       "id": "vietgooners",
       "name": "VietGooners by HuyArs",
       "package": "com.vietgooners.app",
@@ -59,6 +49,16 @@
       "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietgooners-v5.11-30/vietgooners-5.11-30.apk",
       "sha256": "1944b6d93fe5662016e48e6855a0bbad23dd79035a62a6cc01fd899711861ca6",
       "notes": "- Cập nhật lên phiên bản 5.11."
+    },
+    {
+      "id": "vietkey",
+      "name": "VietKey by HuyArs",
+      "package": "com.vikey.keyboard",
+      "versionCode": 167,
+      "versionName": "3.1 (build 167)",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietkey-v3.1-build-167-167/vietkey-3.1-build-167-167.apk",
+      "sha256": "5bb71b9ee82859057ca2cc5c8d185b7000af8758855496666c66f2d311685741",
+      "notes": "VietKey · build 167\n- Sửa Telex: gõ dd trong từ viết tắt ra đ (GĐ, PGĐ, HĐ, QĐ, SĐT, HĐQT, HĐLĐ...).\n- Xóa lùi về chữ viết tắt có đ vẫn gõ tiếp được.\n- Gõ \"photo\" không còn bị đổi thành \"phôt\".\n\n---\nBản dựng tự động: build 167, commit 7c709a8."
     }
   ]
 }
