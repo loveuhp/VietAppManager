@@ -54,11 +54,11 @@
       "id": "vietoffice",
       "name": "VietOffice by HuyArs",
       "package": "com.vietoffice.app",
-      "versionCode": 93,
-      "versionName": "9.5",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietoffice-v9.5-93/vietoffice-9.5-93.apk",
-      "sha256": "8931a4b48a917ecc9de21145c2329d33b59d8d774ebbdf4541b56d5459d9b229",
-      "notes": "- Cập nhật lên phiên bản 9.5."
+      "versionCode": 94,
+      "versionName": "9.6",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietoffice-v9.6-94/vietoffice-9.6-94.apk",
+      "sha256": "db0569eaa0440263a7249264044c3d8f7b435338fb994c064f73605393ae541e",
+      "notes": "- Cập nhật lên phiên bản 9.6."
     }
   ]
 }
