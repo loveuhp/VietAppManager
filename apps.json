@@ -41,16 +41,6 @@
       "notes": "- Cập nhật lên phiên bản 9.3."
     },
     {
-      "id": "vietgooners",
-      "name": "VietGooners by HuyArs",
-      "package": "com.vietgooners.app",
-      "versionCode": 30,
-      "versionName": "5.11",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietgooners-v5.11-30/vietgooners-5.11-30.apk",
-      "sha256": "1944b6d93fe5662016e48e6855a0bbad23dd79035a62a6cc01fd899711861ca6",
-      "notes": "- Cập nhật lên phiên bản 5.11."
-    },
-    {
       "id": "vietkey",
       "name": "VietKey by HuyArs",
       "package": "com.vikey.keyboard",
@@ -59,6 +49,16 @@
       "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietkey-v3.1-build-167-167/vietkey-3.1-build-167-167.apk",
       "sha256": "5bb71b9ee82859057ca2cc5c8d185b7000af8758855496666c66f2d311685741",
       "notes": "VietKey · build 167\n- Sửa Telex: gõ dd trong từ viết tắt ra đ (GĐ, PGĐ, HĐ, QĐ, SĐT, HĐQT, HĐLĐ...).\n- Xóa lùi về chữ viết tắt có đ vẫn gõ tiếp được.\n- Gõ \"photo\" không còn bị đổi thành \"phôt\".\n\n---\nBản dựng tự động: build 167, commit 7c709a8."
+    },
+    {
+      "id": "vietgooners",
+      "name": "VietGooners by HuyArs",
+      "package": "com.vietgooners.app",
+      "versionCode": 31,
+      "versionName": "5.12",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietgooners-v5.12-31/vietgooners-5.12-31.apk",
+      "sha256": "c5b71d718d9171ffbc47a87dfc3655614e3874a5d3d661e1690cfc015de44b6b",
+      "notes": "- Cập nhật lên phiên bản 5.12."
     }
   ]
 }
