@@ -41,16 +41,6 @@
       "notes": "- Cập nhật lên phiên bản 6.0."
     },
     {
-      "id": "viethub",
-      "name": "VietHub by HuyArs",
-      "package": "com.vikey.hub",
-      "versionCode": 288,
-      "versionName": "3.2 (build 288)",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v3.2-build-288-288/viethub-3.2-build-288-288.apk",
-      "sha256": "021b6b1d02d2f2a1d7d5da6ad273f3584be2371cc68f828372a9604194b1048e",
-      "notes": "- Đội hình dự đoán: nhận diện đội theo sân nhà / khách để tránh lệch tên\n- Khi không lấy được đội hình, hộp thoại ghi rõ lý do"
-    },
-    {
       "id": "vietoffice",
       "name": "VietOffice by HuyArs",
       "package": "com.vietoffice.app",
@@ -59,6 +49,16 @@
       "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietoffice-v11.0-110/vietoffice-11.0-110.apk",
       "sha256": "ea7d6b3f39aaa564839da4284587643fa54da484cdebba4f2a92f543895046cf",
       "notes": "- Ẩn số 0 đúng theo thiết lập của từng sheet trong Excel\n- Định dạng kế toán hiện dấu \"-\" cho số 0, định dạng \"#\" để trống như Excel"
+    },
+    {
+      "id": "viethub",
+      "name": "VietHub by HuyArs",
+      "package": "com.vikey.hub",
+      "versionCode": 289,
+      "versionName": "3.3 (build 289)",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v3.3-build-289-289/viethub-3.3-build-289-289.apk",
+      "sha256": "b9463f84e5ac75dc59a380416f65c3f0fc164cb694a173973e50944137e5ea78",
+      "notes": "- Sửa lỗi \"mã 400\": ESPN bỏ truy vấn lịch theo khoảng ngày, app chuyển sang hỏi từng tháng (đội hình dự đoán, phong độ, lịch ESPN)"
     }
   ]
 }
