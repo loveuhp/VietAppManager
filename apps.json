@@ -41,16 +41,6 @@
       "notes": "- Ẩn số 0 đúng theo thiết lập của từng sheet trong Excel\n- Định dạng kế toán hiện dấu \"-\" cho số 0, định dạng \"#\" để trống như Excel"
     },
     {
-      "id": "viethub",
-      "name": "VietHub by HuyArs",
-      "package": "com.vikey.hub",
-      "versionCode": 289,
-      "versionName": "3.3 (build 289)",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v3.3-build-289-289/viethub-3.3-build-289-289.apk",
-      "sha256": "b9463f84e5ac75dc59a380416f65c3f0fc164cb694a173973e50944137e5ea78",
-      "notes": "- Sửa lỗi \"mã 400\": ESPN bỏ truy vấn lịch theo khoảng ngày, app chuyển sang hỏi từng tháng (đội hình dự đoán, phong độ, lịch ESPN)"
-    },
-    {
       "id": "vietgooners",
       "name": "VietGooners by HuyArs",
       "package": "com.vietgooners.app",
@@ -59,6 +49,16 @@
       "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietgooners-v6.1-33/vietgooners-6.1-33.apk",
       "sha256": "27745ed32c9ed18ea7fd91d09e449d870c9c9057a9ec1c432eafaa7709ab1d12",
       "notes": "- Thêm README giới thiệu đầy đủ chức năng\n- VietApps hiện nội dung thay đổi của từng bản cập nhật"
+    },
+    {
+      "id": "viethub",
+      "name": "VietHub by HuyArs",
+      "package": "com.vikey.hub",
+      "versionCode": 290,
+      "versionName": "3.5 (build 290)",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v3.5-build-290-290/viethub-3.5-build-290-290.apk",
+      "sha256": "48e96c6ce5909acb36b24bab189d4ac6e316a80742c1fe310780860cb66a7731",
+      "notes": "- Đội hình dự đoán được tải sẵn về máy cho các trận NH Anh / C1 trong 8 ngày tới (CLB yêu thích trước): mở ra là có, mất mạng vẫn xem được\n- Tự tải lại ở nền mỗi 3 giờ khi có mạng; có nút tải ngay ở Cài đặt Bóng Đá > Dữ liệu lưu trên máy, và \"Tải sẵn toàn bộ\" cũng tải đội hình\n- ESPN lỗi thì lấy từ UEFA (trận C1) hoặc Fantasy Premier League (CLB Anh, tự loại cầu thủ chấn thương / treo giò)\n- Đội hình chính thức đã công bố cũng được lưu lại"
     }
   ]
 }
