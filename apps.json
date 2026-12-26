@@ -41,16 +41,6 @@
       "notes": "- Cập nhật lên phiên bản 6.0."
     },
     {
-      "id": "vietoffice",
-      "name": "VietOffice by HuyArs",
-      "package": "com.vietoffice.app",
-      "versionCode": 101,
-      "versionName": "10.1",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietoffice-v10.1-101/vietoffice-10.1-101.apk",
-      "sha256": "a0bc1a3efebee316753b9ccfe4429c43a89d7fd1d6b0937432673b9ddceb15a6",
-      "notes": "- Cập nhật lên phiên bản 10.1."
-    },
-    {
       "id": "viethub",
       "name": "VietHub by HuyArs",
       "package": "com.vikey.hub",
@@ -59,6 +49,16 @@
       "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v3.2-build-288-288/viethub-3.2-build-288-288.apk",
       "sha256": "021b6b1d02d2f2a1d7d5da6ad273f3584be2371cc68f828372a9604194b1048e",
       "notes": "- Đội hình dự đoán: nhận diện đội theo sân nhà / khách để tránh lệch tên\n- Khi không lấy được đội hình, hộp thoại ghi rõ lý do"
+    },
+    {
+      "id": "vietoffice",
+      "name": "VietOffice by HuyArs",
+      "package": "com.vietoffice.app",
+      "versionCode": 110,
+      "versionName": "11.0",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietoffice-v11.0-110/vietoffice-11.0-110.apk",
+      "sha256": "ea7d6b3f39aaa564839da4284587643fa54da484cdebba4f2a92f543895046cf",
+      "notes": "- Ẩn số 0 đúng theo thiết lập của từng sheet trong Excel\n- Định dạng kế toán hiện dấu \"-\" cho số 0, định dạng \"#\" để trống như Excel"
     }
   ]
 }
