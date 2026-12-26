@@ -11,16 +11,6 @@
       "notes": "- Changelog hiện đầy đủ dưới từng ứng dụng."
     },
     {
-      "id": "vietkey",
-      "name": "VietKey by HuyArs",
-      "package": "com.vikey.keyboard",
-      "versionCode": 168,
-      "versionName": "3.2 (build 168)",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietkey-v3.2-build-168-168/vietkey-3.2-build-168-168.apk",
-      "sha256": "a6bedf332b187778b065f404892b07a299040ae5bc25e50990f784ae5bacad71",
-      "notes": "VietKey · build 168\n- Đổi icon mới (vuông bo góc) ở màn hình chính và trong app.\n\n---\nBản dựng tự động: build 168, commit 7ce03e8."
-    },
-    {
       "id": "vietlunar",
       "name": "VietLunar by HuyArs",
       "package": "vn.huy.amlich",
@@ -59,6 +49,16 @@
       "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v4.1-build-294-294/viethub-4.1-build-294-294.apk",
       "sha256": "1479ad1b6ae698ffffbe64c9a66f93b09c0e5c4d054f622d54cd1833da731bd5",
       "notes": "- Cài đặt Bóng Đá: chuyển chú thích nguồn ảnh cầu thủ vào mục Liên kết nguồn dữ liệu"
+    },
+    {
+      "id": "vietkey",
+      "name": "VietKey by HuyArs",
+      "package": "com.vikey.keyboard",
+      "versionCode": 169,
+      "versionName": "4.0 (build 169)",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietkey-v4.0-build-169-169/vietkey-4.0-build-169-169.apk",
+      "sha256": "f2036b39ff4256c2fb07fa44cec224eee3b8cb2d42e9a42a20cf053de631038c",
+      "notes": "VietKey · build 169\n- Đoán tiếng Anh theo ngữ cảnh: sau 2 từ tiếng Anh, giữ nguyên từ như \"of\", \"this\" (bật/tắt trong Cài đặt).\n- Sửa Telex: gõ được \"huơ\", \"khuơ\"; dungd ra \"đung\", caua ra \"câu\"; \"data\" được trả lại đúng.\n\n---\nBản dựng tự động: build 169, commit 8c49c70."
     }
   ]
 }
