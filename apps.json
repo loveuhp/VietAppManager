@@ -54,11 +54,11 @@
       "id": "viethub",
       "name": "VietHub by HuyArs",
       "package": "com.vikey.hub",
-      "versionCode": 298,
-      "versionName": "4.5 (build 298)",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v4.5-build-298-298/viethub-4.5-build-298-298.apk",
-      "sha256": "c81144b0a093ff288755d5f9efc53d42d40b46bcf84fb1284611e46365aae9c4",
-      "notes": "- Đội hình dự kiến NH Anh / C1 tự tải ngầm khi mở app và khi có lịch mới, lấy cả trận kế tiếp của mỗi đội dù còn xa (vd C1), lưu trên máy để bấm là có"
+      "versionCode": 299,
+      "versionName": "5.0 (build 299)",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v5.0-build-299-299/viethub-5.0-build-299-299.apk",
+      "sha256": "ff974039a0069cbe17e8134b5f906208c18063faeaed1a2c016cfc125f759305",
+      "notes": "- Đội hình ra sân (chính thức) NH Anh / C1 tự cập nhật: hẹn giờ kiểm tra từ 100 phút trước trận, 3 phút hỏi một lần đến khi có, kể cả khi không mở app\n- Cửa sổ Đội hình đang mở tự đổi sang đội hình chính thức khi có; trận đang đá vẫn còn nút Đội hình\n- Cài đặt Bóng Đá: thêm thanh tiến trình khi tải sẵn toàn bộ và tải đội hình (tên mục, số mục, phần trăm)"
     }
   ]
 }
