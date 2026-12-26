@@ -54,11 +54,11 @@
       "id": "viethub",
       "name": "VietHub by HuyArs",
       "package": "com.vikey.hub",
-      "versionCode": 284,
-      "versionName": "2.1 (build 284)",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v2.1-build-284-284/viethub-2.1-build-284-284.apk",
-      "sha256": "53eecd8742bd5f42302f9c78bba2474c1c99545161e0ed2644ee834c024b7b30",
-      "notes": "- VietHub · bản 2.1 · build 284\n- Sửa lỗi tiêu đề thư tiếng Việt hiện dấu ◆? (ví dụ \"NGUY��N\"); thư đã tải được sửa khi mở lại.\n- Thư đọc và thư soạn dùng font Arial / Roboto thông dụng."
+      "versionCode": 285,
+      "versionName": "2.2 (build 285)",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v2.2-build-285-285/viethub-2.2-build-285-285.apk",
+      "sha256": "ac6bf93350def404200022567424ec45c01e91ae64a6970cfd3e4d011595782f",
+      "notes": "- VietHub · bản 2.2 · build 285\n- Đổi icon mới (vuông bo góc) ở màn hình chính và trong app."
     }
   ]
 }
