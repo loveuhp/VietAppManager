@@ -41,16 +41,6 @@
       "notes": "VietKey · build 169\n- Đoán tiếng Anh theo ngữ cảnh: sau 2 từ tiếng Anh, giữ nguyên từ như \"of\", \"this\" (bật/tắt trong Cài đặt).\n- Sửa Telex: gõ được \"huơ\", \"khuơ\"; dungd ra \"đung\", caua ra \"câu\"; \"data\" được trả lại đúng.\n\n---\nBản dựng tự động: build 169, commit 8c49c70."
     },
     {
-      "id": "viethub",
-      "name": "VietHub by HuyArs",
-      "package": "com.vikey.hub",
-      "versionCode": 295,
-      "versionName": "4.2 (build 295)",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v4.2-build-295-295/viethub-4.2-build-295-295.apk",
-      "sha256": "e3ac4eb90ebb482af54387583db7b02eaade35666ab28510eed5693fdffe5aac",
-      "notes": "- Màn Bóng Đá: đổi logo mới và tiêu đề thành VietFootball"
-    },
-    {
       "id": "vietappmanager",
       "name": "VietApps by HuyArs",
       "package": "com.huyars.vietappmanager",
@@ -59,6 +49,16 @@
       "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietappmanager-v4.1-9/vietappmanager-4.1-9.apk",
       "sha256": "1b14bf4f6d7c7309bd967f081257618b03efca2b77575d8229fa4f7fafbd81ad",
       "notes": "- Sửa lỗi khi cập nhật nhiều ứng dụng cùng lúc: các app được cài lần lượt, không đè hộp thoại của nhau."
+    },
+    {
+      "id": "viethub",
+      "name": "VietHub by HuyArs",
+      "package": "com.vikey.hub",
+      "versionCode": 296,
+      "versionName": "4.3 (build 296)",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v4.3-build-296-296/viethub-4.3-build-296-296.apk",
+      "sha256": "ddedc4b4d5abf2545032f69831361c14b6556b5482dbc182d82bf5e4951a80ab",
+      "notes": "- Ghi bàn, Kiến tạo: thêm ảnh tròn của cầu thủ (không tìm được ảnh thì hiện chữ cái đầu tên); bật / tắt chung trong Cài đặt Bóng Đá"
     }
   ]
 }
