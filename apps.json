@@ -1,16 +1,6 @@
 {
   "apps": [
     {
-      "id": "vietappmanager",
-      "name": "VietApps by HuyArs",
-      "package": "com.huyars.vietappmanager",
-      "versionCode": 6,
-      "versionName": "3.2",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietappmanager-v3.2-6/vietappmanager-3.2-6.apk",
-      "sha256": "226533e61bb2455ded180618092ba277defda7bf4d222cfd0417a12279e19f81",
-      "notes": "- Changelog hiện đầy đủ dưới từng ứng dụng."
-    },
-    {
       "id": "vietlunar",
       "name": "VietLunar by HuyArs",
       "package": "vn.huy.amlich",
@@ -59,6 +49,16 @@
       "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v4.2-build-295-295/viethub-4.2-build-295-295.apk",
       "sha256": "e3ac4eb90ebb482af54387583db7b02eaade35666ab28510eed5693fdffe5aac",
       "notes": "- Màn Bóng Đá: đổi logo mới và tiêu đề thành VietFootball"
+    },
+    {
+      "id": "vietappmanager",
+      "name": "VietApps by HuyArs",
+      "package": "com.huyars.vietappmanager",
+      "versionCode": 8,
+      "versionName": "4.0",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietappmanager-v4.0-8/vietappmanager-4.0-8.apk",
+      "sha256": "6343c5dc54af81b610e12ebc5cdabf95f78f4dba58cfca7b47bdf1c408db10f7",
+      "notes": "- Nâng cấp lên phiên bản 4.0.\n- Sửa quy trình phát hành: APK được đưa sang kho công khai sau khi build."
     }
   ]
 }
