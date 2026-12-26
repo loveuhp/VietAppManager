@@ -54,11 +54,11 @@
       "id": "viethub",
       "name": "VietHub by HuyArs",
       "package": "com.vikey.hub",
-      "versionCode": 292,
-      "versionName": "3.7 (build 292)",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v3.7-build-292-292/viethub-3.7-build-292-292.apk",
-      "sha256": "beea42f6faf0dc1f344c0afd8241bd3754a1bb05de700960c84103ee2750856d",
-      "notes": "- Lịch thi đấu: thêm phong độ 5 trận gần nhất của từng đội (✓ thắng, − hoà, ✕ thua) cho các trận sắp đá NH Anh / C1, thẳng hàng sát nút Đội hình; tính từ lịch đã lưu nên mất mạng vẫn hiện"
+      "versionCode": 293,
+      "versionName": "4.0 (build 293)",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v4.0-build-293-293/viethub-4.0-build-293-293.apk",
+      "sha256": "b57e73501a8d824987f57b71e39e050c09614394a4211c7cc929d0c7e3128526",
+      "notes": "- Đội hình: hiện ảnh cầu thủ trên sân (CLB Anh lấy từ Fantasy Premier League, CLB khác ở C1 lấy từ UEFA); không tìm được ảnh thì giữ số áo\n- Ảnh cầu thủ được thu nhỏ, tải sẵn cùng đội hình và lưu trên máy để xem khi mất mạng\n- Cài đặt Bóng Đá: bật / tắt, xoá ảnh cầu thủ; thêm chú thích nguồn ảnh ở cuối trang"
     }
   ]
 }
