@@ -11,16 +11,6 @@
       "notes": "- Changelog hiện đầy đủ dưới từng ứng dụng."
     },
     {
-      "id": "viethub",
-      "name": "VietHub by HuyArs",
-      "package": "com.vikey.hub",
-      "versionCode": 283,
-      "versionName": "2.0 (build 283)",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v2.0-build-283-283/viethub-2.0-build-283-283.apk",
-      "sha256": "74c18af034167c421f703ddf15377ffcea8cf6f479c494c114de3a8b255c3f53",
-      "notes": "- Cập nhật OTA lấy trực tiếp từ kho chung VietAppManager."
-    },
-    {
       "id": "vietlunar",
       "name": "VietLunar by HuyArs",
       "package": "vn.huy.amlich",
@@ -59,6 +49,16 @@
       "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietoffice-v9.7-95/vietoffice-9.7-95.apk",
       "sha256": "b0b3faadae1dd7c97da8837b35340a1322059f2be76c4fa810a6a26adc57cc79",
       "notes": "- Cập nhật lên phiên bản 9.7."
+    },
+    {
+      "id": "viethub",
+      "name": "VietHub by HuyArs",
+      "package": "com.vikey.hub",
+      "versionCode": 284,
+      "versionName": "2.1 (build 284)",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v2.1-build-284-284/viethub-2.1-build-284-284.apk",
+      "sha256": "53eecd8742bd5f42302f9c78bba2474c1c99545161e0ed2644ee834c024b7b30",
+      "notes": "- VietHub · bản 2.1 · build 284\n- Sửa lỗi tiêu đề thư tiếng Việt hiện dấu ◆? (ví dụ \"NGUY��N\"); thư đã tải được sửa khi mở lại.\n- Thư đọc và thư soạn dùng font Arial / Roboto thông dụng."
     }
   ]
 }
