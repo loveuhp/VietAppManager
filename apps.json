@@ -54,11 +54,11 @@
       "id": "vietappmanager",
       "name": "VietApps by HuyArs",
       "package": "com.huyars.vietappmanager",
-      "versionCode": 8,
-      "versionName": "4.0",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietappmanager-v4.0-8/vietappmanager-4.0-8.apk",
-      "sha256": "47127bc529026829b5d19844057db09ed8be08f88ea46d885f11a006b71dc09c",
-      "notes": "- Nâng cấp lên phiên bản 4.0.\n- Sửa quy trình phát hành: APK được đưa sang kho công khai sau khi build."
+      "versionCode": 9,
+      "versionName": "4.1",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietappmanager-v4.1-9/vietappmanager-4.1-9.apk",
+      "sha256": "1b14bf4f6d7c7309bd967f081257618b03efca2b77575d8229fa4f7fafbd81ad",
+      "notes": "- Sửa lỗi khi cập nhật nhiều ứng dụng cùng lúc: các app được cài lần lượt, không đè hộp thoại của nhau."
     }
   ]
 }
