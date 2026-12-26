@@ -31,16 +31,6 @@
       "notes": "- Sửa lỗi không hiện changelog trong VietApps.\n- Sửa lỗi mất mạng khi mở app thì 12 giờ sau mới tự kiểm tra cập nhật lại."
     },
     {
-      "id": "vietgooners",
-      "name": "VietGooners by HuyArs",
-      "package": "com.vietgooners.app",
-      "versionCode": 32,
-      "versionName": "6.0",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietgooners-v6.0-32/vietgooners-6.0-32.apk",
-      "sha256": "2c738cc117828b2783f1c968f01ccc358f8039ef6a94674b27b4b29eb8d1e70f",
-      "notes": "- Cập nhật lên phiên bản 6.0."
-    },
-    {
       "id": "vietoffice",
       "name": "VietOffice by HuyArs",
       "package": "com.vietoffice.app",
@@ -59,6 +49,16 @@
       "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v3.3-build-289-289/viethub-3.3-build-289-289.apk",
       "sha256": "b9463f84e5ac75dc59a380416f65c3f0fc164cb694a173973e50944137e5ea78",
       "notes": "- Sửa lỗi \"mã 400\": ESPN bỏ truy vấn lịch theo khoảng ngày, app chuyển sang hỏi từng tháng (đội hình dự đoán, phong độ, lịch ESPN)"
+    },
+    {
+      "id": "vietgooners",
+      "name": "VietGooners by HuyArs",
+      "package": "com.vietgooners.app",
+      "versionCode": 33,
+      "versionName": "6.1",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietgooners-v6.1-33/vietgooners-6.1-33.apk",
+      "sha256": "27745ed32c9ed18ea7fd91d09e449d870c9c9057a9ec1c432eafaa7709ab1d12",
+      "notes": "- Thêm README giới thiệu đầy đủ chức năng\n- VietApps hiện nội dung thay đổi của từng bản cập nhật"
     }
   ]
 }
