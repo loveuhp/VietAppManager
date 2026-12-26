@@ -54,11 +54,11 @@
       "id": "viethub",
       "name": "VietHub by HuyArs",
       "package": "com.vikey.hub",
-      "versionCode": 297,
-      "versionName": "4.4 (build 297)",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v4.4-build-297-297/viethub-4.4-build-297-297.apk",
-      "sha256": "b2c1b856eb60514e5cb1321db7d0fe77712d94d21378d1bfd0efb439c80f3146",
-      "notes": "- Ghi bàn, Kiến tạo: bỏ nền tròn sau ảnh cầu thủ; chưa có ảnh thì hiện hình người mờ, không nền, cùng cỡ"
+      "versionCode": 298,
+      "versionName": "4.5 (build 298)",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v4.5-build-298-298/viethub-4.5-build-298-298.apk",
+      "sha256": "c81144b0a093ff288755d5f9efc53d42d40b46bcf84fb1284611e46365aae9c4",
+      "notes": "- Đội hình dự kiến NH Anh / C1 tự tải ngầm khi mở app và khi có lịch mới, lấy cả trận kế tiếp của mỗi đội dù còn xa (vd C1), lưu trên máy để bấm là có"
     }
   ]
 }
