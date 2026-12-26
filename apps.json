@@ -11,16 +11,6 @@
       "notes": "- Changelog hiện đầy đủ dưới từng ứng dụng."
     },
     {
-      "id": "vietlunar",
-      "name": "VietLunar by HuyArs",
-      "package": "vn.huy.amlich",
-      "versionCode": 42,
-      "versionName": "4.2",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietlunar-v4.2-42/vietlunar-4.2-42.apk",
-      "sha256": "d92cf8191c8e135da3b18a6324f07475ff4a1108f8afe966825be2e806c90b23",
-      "notes": "- Sửa lỗi không hiện changelog trong VietApps.\n- Sửa lỗi mất mạng khi mở app thì 12 giờ sau mới tự kiểm tra cập nhật lại."
-    },
-    {
       "id": "vietgooners",
       "name": "VietGooners by HuyArs",
       "package": "com.vietgooners.app",
@@ -59,6 +49,16 @@
       "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietkey-v3.2-build-168-168/vietkey-3.2-build-168-168.apk",
       "sha256": "a6bedf332b187778b065f404892b07a299040ae5bc25e50990f784ae5bacad71",
       "notes": "VietKey · build 168\n- Đổi icon mới (vuông bo góc) ở màn hình chính và trong app.\n\n---\nBản dựng tự động: build 168, commit 7ce03e8."
+    },
+    {
+      "id": "vietlunar",
+      "name": "VietLunar by HuyArs",
+      "package": "vn.huy.amlich",
+      "versionCode": 43,
+      "versionName": "4.3",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietlunar-v4.3-43/vietlunar-4.3-43.apk",
+      "sha256": "387a3669749114a8fdd5155f960287af1dd728b95e077b6896895ccb1947bcc9",
+      "notes": "- Sửa lỗi không hiện changelog trong VietApps.\n- Sửa lỗi mất mạng khi mở app thì 12 giờ sau mới tự kiểm tra cập nhật lại."
     }
   ]
 }
