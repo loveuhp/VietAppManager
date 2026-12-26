@@ -41,16 +41,6 @@
       "notes": "- Sửa lỗi không hiện changelog trong VietApps.\n- Sửa lỗi mất mạng khi mở app thì 12 giờ sau mới tự kiểm tra cập nhật lại."
     },
     {
-      "id": "vietoffice",
-      "name": "VietOffice by HuyArs",
-      "package": "com.vietoffice.app",
-      "versionCode": 96,
-      "versionName": "9.8",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietoffice-v9.8-96/vietoffice-9.8-96.apk",
-      "sha256": "8dce8738aa8cfbf09b321b495aba1188a64ab353ef806646843926ee6f7d56bc",
-      "notes": "- Cập nhật lên phiên bản 9.8."
-    },
-    {
       "id": "vietgooners",
       "name": "VietGooners by HuyArs",
       "package": "com.vietgooners.app",
@@ -59,6 +49,16 @@
       "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietgooners-v6.0-32/vietgooners-6.0-32.apk",
       "sha256": "2c738cc117828b2783f1c968f01ccc358f8039ef6a94674b27b4b29eb8d1e70f",
       "notes": "- Cập nhật lên phiên bản 6.0."
+    },
+    {
+      "id": "vietoffice",
+      "name": "VietOffice by HuyArs",
+      "package": "com.vietoffice.app",
+      "versionCode": 100,
+      "versionName": "10.0",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietoffice-v10.0-100/vietoffice-10.0-100.apk",
+      "sha256": "27416c83a9dfb2cb9d7ab85c2a5169f0cd7b7a06f3c561bf4e091ebbf0c99a60",
+      "notes": "- Cập nhật lên phiên bản 10.0."
     }
   ]
 }
