@@ -54,11 +54,11 @@
       "id": "viethub",
       "name": "VietHub by HuyArs",
       "package": "com.vikey.hub",
-      "versionCode": 296,
-      "versionName": "4.3 (build 296)",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v4.3-build-296-296/viethub-4.3-build-296-296.apk",
-      "sha256": "ddedc4b4d5abf2545032f69831361c14b6556b5482dbc182d82bf5e4951a80ab",
-      "notes": "- Ghi bàn, Kiến tạo: thêm ảnh tròn của cầu thủ (không tìm được ảnh thì hiện chữ cái đầu tên); bật / tắt chung trong Cài đặt Bóng Đá"
+      "versionCode": 297,
+      "versionName": "4.4 (build 297)",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v4.4-build-297-297/viethub-4.4-build-297-297.apk",
+      "sha256": "b2c1b856eb60514e5cb1321db7d0fe77712d94d21378d1bfd0efb439c80f3146",
+      "notes": "- Ghi bàn, Kiến tạo: bỏ nền tròn sau ảnh cầu thủ; chưa có ảnh thì hiện hình người mờ, không nền, cùng cỡ"
     }
   ]
 }
