@@ -21,16 +21,6 @@
       "notes": "- Sửa lỗi không hiện changelog trong VietApps.\n- Sửa lỗi mất mạng khi mở app thì 12 giờ sau mới tự kiểm tra cập nhật lại."
     },
     {
-      "id": "vietkey",
-      "name": "VietKey by HuyArs",
-      "package": "com.vikey.keyboard",
-      "versionCode": 167,
-      "versionName": "3.1 (build 167)",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietkey-v3.1-build-167-167/vietkey-3.1-build-167-167.apk",
-      "sha256": "5bb71b9ee82859057ca2cc5c8d185b7000af8758855496666c66f2d311685741",
-      "notes": "VietKey · build 167\n- Sửa Telex: gõ dd trong từ viết tắt ra đ (GĐ, PGĐ, HĐ, QĐ, SĐT, HĐQT, HĐLĐ...).\n- Xóa lùi về chữ viết tắt có đ vẫn gõ tiếp được.\n- Gõ \"photo\" không còn bị đổi thành \"phôt\".\n\n---\nBản dựng tự động: build 167, commit 7c709a8."
-    },
-    {
       "id": "vietgooners",
       "name": "VietGooners by HuyArs",
       "package": "com.vietgooners.app",
@@ -59,6 +49,16 @@
       "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v2.2-build-285-285/viethub-2.2-build-285-285.apk",
       "sha256": "ac6bf93350def404200022567424ec45c01e91ae64a6970cfd3e4d011595782f",
       "notes": "- VietHub · bản 2.2 · build 285\n- Đổi icon mới (vuông bo góc) ở màn hình chính và trong app."
+    },
+    {
+      "id": "vietkey",
+      "name": "VietKey by HuyArs",
+      "package": "com.vikey.keyboard",
+      "versionCode": 168,
+      "versionName": "3.2 (build 168)",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietkey-v3.2-build-168-168/vietkey-3.2-build-168-168.apk",
+      "sha256": "a6bedf332b187778b065f404892b07a299040ae5bc25e50990f784ae5bacad71",
+      "notes": "VietKey · build 168\n- Đổi icon mới (vuông bo góc) ở màn hình chính và trong app.\n\n---\nBản dựng tự động: build 168, commit 7ce03e8."
     }
   ]
 }
