@@ -11,16 +11,6 @@
       "notes": "- Changelog hiện đầy đủ dưới từng ứng dụng."
     },
     {
-      "id": "vietoffice",
-      "name": "VietOffice by HuyArs",
-      "package": "com.vietoffice.app",
-      "versionCode": 95,
-      "versionName": "9.7",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietoffice-v9.7-95/vietoffice-9.7-95.apk",
-      "sha256": "b0b3faadae1dd7c97da8837b35340a1322059f2be76c4fa810a6a26adc57cc79",
-      "notes": "- Cập nhật lên phiên bản 9.7."
-    },
-    {
       "id": "viethub",
       "name": "VietHub by HuyArs",
       "package": "com.vikey.hub",
@@ -59,6 +49,16 @@
       "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietgooners-v5.12-31/vietgooners-5.12-31.apk",
       "sha256": "3a7835c24d417a469680d8651d57e2835f584b2955ed2ca6664e6c1415a62d89",
       "notes": "- Cập nhật lên phiên bản 5.12."
+    },
+    {
+      "id": "vietoffice",
+      "name": "VietOffice by HuyArs",
+      "package": "com.vietoffice.app",
+      "versionCode": 96,
+      "versionName": "9.8",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietoffice-v9.8-96/vietoffice-9.8-96.apk",
+      "sha256": "8dce8738aa8cfbf09b321b495aba1188a64ab353ef806646843926ee6f7d56bc",
+      "notes": "- Cập nhật lên phiên bản 9.8."
     }
   ]
 }
