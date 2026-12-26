@@ -57,7 +57,7 @@
       "versionCode": 8,
       "versionName": "4.0",
       "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietappmanager-v4.0-8/vietappmanager-4.0-8.apk",
-      "sha256": "6343c5dc54af81b610e12ebc5cdabf95f78f4dba58cfca7b47bdf1c408db10f7",
+      "sha256": "47127bc529026829b5d19844057db09ed8be08f88ea46d885f11a006b71dc09c",
       "notes": "- Nâng cấp lên phiên bản 4.0.\n- Sửa quy trình phát hành: APK được đưa sang kho công khai sau khi build."
     }
   ]
