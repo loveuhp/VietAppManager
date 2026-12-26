@@ -41,16 +41,6 @@
       "notes": "- Cập nhật lên phiên bản 6.0."
     },
     {
-      "id": "vietoffice",
-      "name": "VietOffice by HuyArs",
-      "package": "com.vietoffice.app",
-      "versionCode": 100,
-      "versionName": "10.0",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietoffice-v10.0-100/vietoffice-10.0-100.apk",
-      "sha256": "27416c83a9dfb2cb9d7ab85c2a5169f0cd7b7a06f3c561bf4e091ebbf0c99a60",
-      "notes": "- Cập nhật lên phiên bản 10.0."
-    },
-    {
       "id": "viethub",
       "name": "VietHub by HuyArs",
       "package": "com.vikey.hub",
@@ -59,6 +49,16 @@
       "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v3.0-build-286-286/viethub-3.0-build-286-286.apk",
       "sha256": "662efd5a3fc787ae0bf3393bad1a35278a46696845dae1be261c744ec771a473",
       "notes": "- Đội hình dự đoán vẽ trên sơ đồ sân cho NH Anh và C1 (suy từ 5 trận gần nhất, nguồn ESPN); có đội hình chính thức thì tự thay\n- Trận NH Anh / C1 sắp đá có nút 👕 để xem đội hình hai đội\n- Sửa lỗi xếp nhầm vị trí cầu thủ lấy từ ESPN (trung vệ, tiền vệ cánh bị tính là tiền đạo)"
+    },
+    {
+      "id": "vietoffice",
+      "name": "VietOffice by HuyArs",
+      "package": "com.vietoffice.app",
+      "versionCode": 101,
+      "versionName": "10.1",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietoffice-v10.1-101/vietoffice-10.1-101.apk",
+      "sha256": "a0bc1a3efebee316753b9ccfe4429c43a89d7fd1d6b0937432673b9ddceb15a6",
+      "notes": "- Cập nhật lên phiên bản 10.1."
     }
   ]
 }
