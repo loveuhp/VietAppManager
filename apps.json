@@ -54,11 +54,11 @@
       "id": "viethub",
       "name": "VietHub by HuyArs",
       "package": "com.vikey.hub",
-      "versionCode": 293,
-      "versionName": "4.0 (build 293)",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v4.0-build-293-293/viethub-4.0-build-293-293.apk",
-      "sha256": "b57e73501a8d824987f57b71e39e050c09614394a4211c7cc929d0c7e3128526",
-      "notes": "- Đội hình: hiện ảnh cầu thủ trên sân (CLB Anh lấy từ Fantasy Premier League, CLB khác ở C1 lấy từ UEFA); không tìm được ảnh thì giữ số áo\n- Ảnh cầu thủ được thu nhỏ, tải sẵn cùng đội hình và lưu trên máy để xem khi mất mạng\n- Cài đặt Bóng Đá: bật / tắt, xoá ảnh cầu thủ; thêm chú thích nguồn ảnh ở cuối trang"
+      "versionCode": 294,
+      "versionName": "4.1 (build 294)",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v4.1-build-294-294/viethub-4.1-build-294-294.apk",
+      "sha256": "1479ad1b6ae698ffffbe64c9a66f93b09c0e5c4d054f622d54cd1833da731bd5",
+      "notes": "- Cài đặt Bóng Đá: chuyển chú thích nguồn ảnh cầu thủ vào mục Liên kết nguồn dữ liệu"
     }
   ]
 }
