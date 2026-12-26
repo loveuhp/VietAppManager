@@ -54,11 +54,11 @@
       "id": "viethub",
       "name": "VietHub by HuyArs",
       "package": "com.vikey.hub",
-      "versionCode": 287,
-      "versionName": "3.1 (build 287)",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v3.1-build-287-287/viethub-3.1-build-287-287.apk",
-      "sha256": "a885da2adb496896a06fc31f4a2b2a4950871c4372e2f40891a010e85e624e04",
-      "notes": "- Sửa lỗi không hiện nút xem đội hình khi lịch lấy từ ESPN\n- Nút 👕 đổi thành nút chữ \"Đội hình\" cho dễ thấy"
+      "versionCode": 288,
+      "versionName": "3.2 (build 288)",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v3.2-build-288-288/viethub-3.2-build-288-288.apk",
+      "sha256": "021b6b1d02d2f2a1d7d5da6ad273f3584be2371cc68f828372a9604194b1048e",
+      "notes": "- Đội hình dự đoán: nhận diện đội theo sân nhà / khách để tránh lệch tên\n- Khi không lấy được đội hình, hộp thoại ghi rõ lý do"
     }
   ]
 }
