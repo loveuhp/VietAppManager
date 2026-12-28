@@ -54,11 +54,11 @@
       "id": "viethub",
       "name": "VietHub by HuyArs",
       "package": "com.vikey.hub",
-      "versionCode": 301,
-      "versionName": "5.2 (build 301)",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v5.2-build-301-301/viethub-5.2-build-301-301.apk",
-      "sha256": "af25881f44c9e984f4e56852f2d6a9062de1722f3a9a78cd1bb8a7e5da4d8a8b",
-      "notes": "- Sửa lỗi dịch vụ lắng nghe không kết nối (thường gặp sau khi cập nhật hoặc bị tắt nền): VietHub tự nối lại, không cần tắt / bật lại quyền đọc thông báo"
+      "versionCode": 302,
+      "versionName": "6.0 (build 302)",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v6.0-build-302-302/viethub-6.0-build-302-302.apk",
+      "sha256": "bc84293709fc9a1d4958abac70d1b4752cf0c85ebb72dccdb0963fce3c7e0d22",
+      "notes": "- VietHub 6.0 (build 302): chỉ tải đội hình và ảnh cầu thủ khi có thông tin mới\n- Ảnh đã lưu không tải lại; danh sách cầu thủ chỉ hỏi lại khi đội hình có người mới\n- Đội hình dự đoán chỉ tải lại khi đội vừa đá thêm trận, vào 24 giờ trước trận hoặc bản lưu đã quá 7 ngày\n- Nút tải toàn bộ cũng bỏ qua đội hình và ảnh đã có"
     }
   ]
 }
