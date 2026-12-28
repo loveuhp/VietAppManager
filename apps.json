@@ -41,16 +41,6 @@
       "notes": "- Sửa lỗi khi cập nhật nhiều ứng dụng cùng lúc: các app được cài lần lượt, không đè hộp thoại của nhau."
     },
     {
-      "id": "viethub",
-      "name": "VietHub by HuyArs",
-      "package": "com.vikey.hub",
-      "versionCode": 304,
-      "versionName": "6.2 (build 304)",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v6.2-build-304-304/viethub-6.2-build-304-304.apk",
-      "sha256": "7278500b77eb058dd921f25a4f722e2200bfe289ce8da5d4ba6e871bc626ecb4",
-      "notes": "- VietHub 6.2 (build 304): đội hình dự kiến chỉ tải một lần, chỉ bổ sung trận chưa có\n- Đội hình chính thức chỉ cập nhật quanh giờ đá\n- Ảnh cầu thủ tải một lần cho các CLB trong lịch, sau đó chỉ thêm ảnh còn thiếu và cầu thủ mới"
-    },
-    {
       "id": "vietlunar",
       "name": "VietLunar by HuyArs",
       "package": "vn.huy.amlich",
@@ -59,6 +49,16 @@
       "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietlunar-v5.0-50/vietlunar-5.0-50.apk",
       "sha256": "0a42f303a162f56ac20abba9918b7816522ed5a3c052c44df214faa2d92c5f21",
       "notes": "- Sửa lỗi không hiện changelog trong VietApps.\n- Sửa lỗi mất mạng khi mở app thì 12 giờ sau mới tự kiểm tra cập nhật lại."
+    },
+    {
+      "id": "viethub",
+      "name": "VietHub by HuyArs",
+      "package": "com.vikey.hub",
+      "versionCode": 305,
+      "versionName": "6.3 (build 305)",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v6.3-build-305-305/viethub-6.3-build-305-305.apk",
+      "sha256": "ef58b1103eabb565e26219bafbbed47a92cecf9778e6d14ba61e1644aeba3670",
+      "notes": "- VietHub 6.3 (build 305): Cài đặt Bóng Đá thêm chú thích phụ riêng cho dữ liệu trận, đội hình và ảnh cầu thủ\n- Khi có nội dung mới, chú thích chỉ nêu phần vừa tải (giải, trận, cầu thủ) kèm giờ tải"
     }
   ]
 }
