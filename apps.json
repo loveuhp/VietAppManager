@@ -54,11 +54,11 @@
       "id": "viethub",
       "name": "VietHub by HuyArs",
       "package": "com.vikey.hub",
-      "versionCode": 312,
-      "versionName": "7.6 (build 312)",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v7.6-build-312-312/viethub-7.6-build-312-312.apk",
-      "sha256": "1d04b9cb8d0e69874eac70109ef7c417152d93cc1fc54492a9e25c5fbdff1ee2",
-      "notes": "- Đội hình: CLB ngoài Anh (vd Real Betis) thiếu ảnh cầu thủ thì tự tìm thêm ở Wikipedia ngay khi mở"
+      "versionCode": 313,
+      "versionName": "7.7 (build 313)",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v7.7-build-313-313/viethub-7.7-build-313-313.apk",
+      "sha256": "8e6e8150857935352d0799ca3882fe49d605d76f914e38284ce5a2ffb553a110",
+      "notes": "- Đội hình: khi thiếu ảnh cầu thủ thì ghi rõ dưới sân đang vướng ở bước nào (để tìm lỗi)\n- Hỏi lại Wikipedia cho những cầu thủ lượt trước chưa tìm được"
     }
   ]
 }
