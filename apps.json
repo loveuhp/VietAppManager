@@ -54,11 +54,11 @@
       "id": "viethub",
       "name": "VietHub by HuyArs",
       "package": "com.vikey.hub",
-      "versionCode": 311,
-      "versionName": "7.5 (build 311)",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v7.5-build-311-311/viethub-7.5-build-311-311.apk",
-      "sha256": "2ebed333cd7bc34412902741ef25971931cc0dfe20e75396bc890013146c491b",
-      "notes": "- Sửa lỗi khiến bản 7.0 không build được (thiếu dấu đóng ngoặc ở phần lưu ảnh cầu thủ)\n- (Từ 7.0) Chạm vào đội ở bảng xếp hạng để xem ảnh toàn bộ cầu thủ (xem được khi mất mạng)\n- (Từ 7.0) Tự tải ảnh cầu thủ 5 giải lớn và C1 khi có mạng (Wi-Fi hoặc 4G/5G), thiếu thì lấy thêm từ Wikipedia\n- (Từ 7.0) Ảnh lưu dạng WebP cho nhẹ máy"
+      "versionCode": 312,
+      "versionName": "7.6 (build 312)",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v7.6-build-312-312/viethub-7.6-build-312-312.apk",
+      "sha256": "1d04b9cb8d0e69874eac70109ef7c417152d93cc1fc54492a9e25c5fbdff1ee2",
+      "notes": "- Đội hình: CLB ngoài Anh (vd Real Betis) thiếu ảnh cầu thủ thì tự tìm thêm ở Wikipedia ngay khi mở"
     }
   ]
 }
