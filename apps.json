@@ -54,11 +54,11 @@
       "id": "viethub",
       "name": "VietHub by HuyArs",
       "package": "com.vikey.hub",
-      "versionCode": 305,
-      "versionName": "6.3 (build 305)",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v6.3-build-305-305/viethub-6.3-build-305-305.apk",
-      "sha256": "ef58b1103eabb565e26219bafbbed47a92cecf9778e6d14ba61e1644aeba3670",
-      "notes": "- VietHub 6.3 (build 305): Cài đặt Bóng Đá thêm chú thích phụ riêng cho dữ liệu trận, đội hình và ảnh cầu thủ\n- Khi có nội dung mới, chú thích chỉ nêu phần vừa tải (giải, trận, cầu thủ) kèm giờ tải"
+      "versionCode": 307,
+      "versionName": "6.5 (build 307)",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v6.5-build-307-307/viethub-6.5-build-307-307.apk",
+      "sha256": "ed8aad3088b1e1f7d0b6570d7d8944a443b86a0deae058960796379e2cb8ad7e",
+      "notes": "- Ảnh cầu thủ: kiểm tra chạy ngầm, chỉ hiện thanh tải khi thật sự có ảnh mới\n- Bấm \"Tải ảnh ngay\" mà không có gì mới thì báo \"Không có ảnh cầu thủ mới\""
     }
   ]
 }
