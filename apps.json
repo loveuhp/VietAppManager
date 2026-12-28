@@ -54,11 +54,11 @@
       "id": "viethub",
       "name": "VietHub by HuyArs",
       "package": "com.vikey.hub",
-      "versionCode": 300,
-      "versionName": "5.1 (build 300)",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v5.1-build-300-300/viethub-5.1-build-300-300.apk",
-      "sha256": "dff4476219dee2ac0f1264cb0596c300f42b41a99551c5c341590f86806f83d3",
-      "notes": "- Cài đặt Bóng Đá: thanh tiến trình riêng cho dữ liệu trận, đội hình và ảnh cầu thủ; thêm nút \"Tải ảnh ngay\"\n- Hiện giờ cập nhật gần nhất của từng mục tải về (xem được từng giải, từng loại dữ liệu)\n- Công tắc \"Tự động tải (tất cả)\" và công tắc riêng cho dữ liệu trận, đội hình, ảnh cầu thủ"
+      "versionCode": 301,
+      "versionName": "5.2 (build 301)",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v5.2-build-301-301/viethub-5.2-build-301-301.apk",
+      "sha256": "af25881f44c9e984f4e56852f2d6a9062de1722f3a9a78cd1bb8a7e5da4d8a8b",
+      "notes": "- Sửa lỗi dịch vụ lắng nghe không kết nối (thường gặp sau khi cập nhật hoặc bị tắt nền): VietHub tự nối lại, không cần tắt / bật lại quyền đọc thông báo"
     }
   ]
 }
