@@ -54,11 +54,11 @@
       "id": "viethub",
       "name": "VietHub by HuyArs",
       "package": "com.vikey.hub",
-      "versionCode": 313,
-      "versionName": "7.7 (build 313)",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v7.7-build-313-313/viethub-7.7-build-313-313.apk",
-      "sha256": "8e6e8150857935352d0799ca3882fe49d605d76f914e38284ce5a2ffb553a110",
-      "notes": "- Đội hình: khi thiếu ảnh cầu thủ thì ghi rõ dưới sân đang vướng ở bước nào (để tìm lỗi)\n- Hỏi lại Wikipedia cho những cầu thủ lượt trước chưa tìm được"
+      "versionCode": 314,
+      "versionName": "7.8 (build 314)",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v7.8-build-314-314/viethub-7.8-build-314-314.apk",
+      "sha256": "ebfea110ff240bf4ab7ac14fbd5d888882a5d2d4bda3894ba828fd286fe28a06",
+      "notes": "- Thêm nguồn ảnh cầu thủ TheSportsDB cho CLB ngoài Anh; ảnh hiện dần từng người (nguồn miễn phí giới hạn 30 lượt/phút)\n- Đội hình và Ghi bàn chỉ tải ảnh những người đang xem, không tải cả đội"
     }
   ]
 }
