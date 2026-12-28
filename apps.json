@@ -54,11 +54,11 @@
       "id": "viethub",
       "name": "VietHub by HuyArs",
       "package": "com.vikey.hub",
-      "versionCode": 302,
-      "versionName": "6.0 (build 302)",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v6.0-build-302-302/viethub-6.0-build-302-302.apk",
-      "sha256": "bc84293709fc9a1d4958abac70d1b4752cf0c85ebb72dccdb0963fce3c7e0d22",
-      "notes": "- VietHub 6.0 (build 302): chỉ tải đội hình và ảnh cầu thủ khi có thông tin mới\n- Ảnh đã lưu không tải lại; danh sách cầu thủ chỉ hỏi lại khi đội hình có người mới\n- Đội hình dự đoán chỉ tải lại khi đội vừa đá thêm trận, vào 24 giờ trước trận hoặc bản lưu đã quá 7 ngày\n- Nút tải toàn bộ cũng bỏ qua đội hình và ảnh đã có"
+      "versionCode": 303,
+      "versionName": "6.1 (build 303)",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v6.1-build-303-303/viethub-6.1-build-303-303.apk",
+      "sha256": "35482005e1dc36ef94ff9d82539938340c3ffe17ee2d5b1706a3654f70dee4da",
+      "notes": "- VietHub 6.1 (build 303): không còn duyệt lại các đội chỉ vì có cầu thủ không có ảnh\n- Cầu thủ nguồn không có ảnh được ghi nhớ, 7 ngày sau mới tra lại (hoặc khi bấm Tải ảnh ngay)"
     }
   ]
 }
