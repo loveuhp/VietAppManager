@@ -54,11 +54,11 @@
       "id": "viethub",
       "name": "VietHub by HuyArs",
       "package": "com.vikey.hub",
-      "versionCode": 309,
-      "versionName": "6.7 (build 309)",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v6.7-build-309-309/viethub-6.7-build-309-309.apk",
-      "sha256": "827903339106ef0d71882aae71c78265738ac4b64f97d73a53e9a7cf6ced166d",
-      "notes": "- Ảnh cầu thủ CLB Cup C1: gom từ 8 trận C1 của mùa (trước chỉ 3), một trận lỗi không làm mất ảnh cả đội"
+      "versionCode": 311,
+      "versionName": "7.5 (build 311)",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v7.5-build-311-311/viethub-7.5-build-311-311.apk",
+      "sha256": "2ebed333cd7bc34412902741ef25971931cc0dfe20e75396bc890013146c491b",
+      "notes": "- Sửa lỗi khiến bản 7.0 không build được (thiếu dấu đóng ngoặc ở phần lưu ảnh cầu thủ)\n- (Từ 7.0) Chạm vào đội ở bảng xếp hạng để xem ảnh toàn bộ cầu thủ (xem được khi mất mạng)\n- (Từ 7.0) Tự tải ảnh cầu thủ 5 giải lớn và C1 khi có mạng (Wi-Fi hoặc 4G/5G), thiếu thì lấy thêm từ Wikipedia\n- (Từ 7.0) Ảnh lưu dạng WebP cho nhẹ máy"
     }
   ]
 }
