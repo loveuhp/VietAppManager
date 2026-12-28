@@ -54,11 +54,11 @@
       "id": "viethub",
       "name": "VietHub by HuyArs",
       "package": "com.vikey.hub",
-      "versionCode": 308,
-      "versionName": "6.6 (build 308)",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v6.6-build-308-308/viethub-6.6-build-308-308.apk",
-      "sha256": "35671258e3e1fcbb4a9a75f2faa55552d224177e113ca6d8b47ae543cc6baf35",
-      "notes": "- Sửa ảnh cầu thủ lúc hiện lúc không: ảnh đã lưu hiện ngay, không phải chờ lượt quét đang chạy\n- Tìm ảnh theo mọi tên của CLB (mỗi nguồn lịch gọi một kiểu), tránh hai luồng cùng ghi một ảnh"
+      "versionCode": 309,
+      "versionName": "6.7 (build 309)",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v6.7-build-309-309/viethub-6.7-build-309-309.apk",
+      "sha256": "827903339106ef0d71882aae71c78265738ac4b64f97d73a53e9a7cf6ced166d",
+      "notes": "- Ảnh cầu thủ CLB Cup C1: gom từ 8 trận C1 của mùa (trước chỉ 3), một trận lỗi không làm mất ảnh cả đội"
     }
   ]
 }
