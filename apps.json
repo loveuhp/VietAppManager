@@ -54,11 +54,11 @@
       "id": "viethub",
       "name": "VietHub by HuyArs",
       "package": "com.vikey.hub",
-      "versionCode": 307,
-      "versionName": "6.5 (build 307)",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v6.5-build-307-307/viethub-6.5-build-307-307.apk",
-      "sha256": "ed8aad3088b1e1f7d0b6570d7d8944a443b86a0deae058960796379e2cb8ad7e",
-      "notes": "- Ảnh cầu thủ: kiểm tra chạy ngầm, chỉ hiện thanh tải khi thật sự có ảnh mới\n- Bấm \"Tải ảnh ngay\" mà không có gì mới thì báo \"Không có ảnh cầu thủ mới\""
+      "versionCode": 308,
+      "versionName": "6.6 (build 308)",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v6.6-build-308-308/viethub-6.6-build-308-308.apk",
+      "sha256": "35671258e3e1fcbb4a9a75f2faa55552d224177e113ca6d8b47ae543cc6baf35",
+      "notes": "- Sửa ảnh cầu thủ lúc hiện lúc không: ảnh đã lưu hiện ngay, không phải chờ lượt quét đang chạy\n- Tìm ảnh theo mọi tên của CLB (mỗi nguồn lịch gọi một kiểu), tránh hai luồng cùng ghi một ảnh"
     }
   ]
 }
