@@ -54,11 +54,11 @@
       "id": "viethub",
       "name": "VietHub by HuyArs",
       "package": "com.vikey.hub",
-      "versionCode": 322,
-      "versionName": "8.5 (build 322)",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v8.5-build-322-322/viethub-8.5-build-322-322.apk",
-      "sha256": "f99767156206a84de191f80584ea59687d0ad475d335ddb1aabf41f7afbfe4b7",
-      "notes": "- Bỏ mục \"Ảnh cầu thủ\" trong Cài đặt Bóng Đá, xoá toàn bộ ảnh cầu thủ đã lưu trước đây\n- Ảnh cầu thủ chỉ tải ngầm cho CLB yêu thích, không hiện tiến trình hay chú thích; đội khác không tải, không hiện ảnh\n- Dữ liệu trận đấu tự tải liên tục (15 phút một lượt), chạy riêng, không phụ thuộc đội hình và ảnh"
+      "versionCode": 323,
+      "versionName": "9.0 (build 323)",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v9.0-build-323-323/viethub-9.0-build-323-323.apk",
+      "sha256": "b28dab2ba2d7637d165491eb128643f834eb6e9644b4cb3315560f131d32778a",
+      "notes": "- Bỏ hoàn toàn ảnh cầu thủ ở mọi nơi (sơ đồ đội hình, bảng ghi bàn, danh sách đội, tải ngầm) và xoá ảnh đã lưu\n- Chạm vào đội ở bảng xếp hạng mở thẳng thông tin đội trên Google"
     }
   ]
 }
