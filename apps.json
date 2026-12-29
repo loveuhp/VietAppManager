@@ -54,11 +54,11 @@
       "id": "viethub",
       "name": "VietHub by HuyArs",
       "package": "com.vikey.hub",
-      "versionCode": 330,
-      "versionName": "9.8 (build 330)",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v9.8-build-330-330/viethub-9.8-build-330-330.apk",
-      "sha256": "c63abfb98ab76af921ef38cda23fe0a9b807df016745e2a2963b1051466ad1e7",
-      "notes": "- Mail: sửa tệp đính kèm tên dài bị mất đuôi (.docx...) khiến ứng dụng khác không mở được\n- Mail: xem trước Word đọc được thêm chữ trong hộp văn bản, tệp xuất từ phần mềm khác (kể cả \"Word\" thực chất là HTML)\n- Mail: tệp Word có mật khẩu hoặc là RTF hiện rõ lý do không xem trước được"
+      "versionCode": 331,
+      "versionName": "9.9 (build 331)",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v9.9-build-331-331/viethub-9.9-build-331-331.apk",
+      "sha256": "6d97f477d519881055988bfe8c6bca9d308e85b5816a3fb5e481216a1bf38a13",
+      "notes": "- Mail: xem trước Word giữ định dạng gốc (khổ trang, căn lề, phông và cỡ chữ, thụt dòng, đánh số, bảng và viền, ảnh đúng cỡ)"
     }
   ]
 }
