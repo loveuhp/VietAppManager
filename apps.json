@@ -54,11 +54,11 @@
       "id": "viethub",
       "name": "VietHub by HuyArs",
       "package": "com.vikey.hub",
-      "versionCode": 318,
-      "versionName": "7.12 (build 318)",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v7.12-build-318-318/viethub-7.12-build-318-318.apk",
-      "sha256": "730bfeab61481e12d61e0bacc7930222f8c0652c95a0d471900e5bf5ac081267",
-      "notes": "- Tải sẵn cả ghi bàn, kiến tạo của 6 giải; bảng xếp hạng và ghi bàn được tải trước\n- Lượt tải nền chừa hạn mức cho người đang xem, mở tab không phải xếp hàng chờ"
+      "versionCode": 319,
+      "versionName": "7.13 (build 319)",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v7.13-build-319-319/viethub-7.13-build-319-319.apk",
+      "sha256": "0279f8931d0a2d070dc685cd98291423fa42941461741208ce9fc2d9912adc3c",
+      "notes": "- Cài đặt Bóng Đá: ghi số ảnh cầu thủ đã tải trên tổng số và số còn thiếu"
     }
   ]
 }
