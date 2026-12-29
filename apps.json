@@ -54,11 +54,11 @@
       "id": "viethub",
       "name": "VietHub by HuyArs",
       "package": "com.vikey.hub",
-      "versionCode": 319,
-      "versionName": "7.13 (build 319)",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v7.13-build-319-319/viethub-7.13-build-319-319.apk",
-      "sha256": "0279f8931d0a2d070dc685cd98291423fa42941461741208ce9fc2d9912adc3c",
-      "notes": "- Cài đặt Bóng Đá: ghi số ảnh cầu thủ đã tải trên tổng số và số còn thiếu"
+      "versionCode": 320,
+      "versionName": "7.14 (build 320)",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v7.14-build-320-320/viethub-7.14-build-320-320.apk",
+      "sha256": "328d507988c5e94c1e9db569bc9922d98e20407b2b983eac483c1397b1bdb676",
+      "notes": "- Tải dữ liệu trận, đội hình và ảnh cầu thủ song song\n- Ảnh: tải 3 đội cùng lúc từ FPL, UEFA, Wikipedia trước; nguồn chậm TheSportsDB tìm bù sau"
     }
   ]
 }
