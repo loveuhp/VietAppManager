@@ -54,11 +54,11 @@
       "id": "viethub",
       "name": "VietHub by HuyArs",
       "package": "com.vikey.hub",
-      "versionCode": 323,
-      "versionName": "9.0 (build 323)",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v9.0-build-323-323/viethub-9.0-build-323-323.apk",
-      "sha256": "b28dab2ba2d7637d165491eb128643f834eb6e9644b4cb3315560f131d32778a",
-      "notes": "- Bỏ hoàn toàn ảnh cầu thủ ở mọi nơi (sơ đồ đội hình, bảng ghi bàn, danh sách đội, tải ngầm) và xoá ảnh đã lưu\n- Chạm vào đội ở bảng xếp hạng mở thẳng thông tin đội trên Google"
+      "versionCode": 324,
+      "versionName": "9.1 (build 324)",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v9.1-build-324-324/viethub-9.1-build-324-324.apk",
+      "sha256": "004a847f60eecf64085f7976e46c4ef99e5777e468d2a572a8b0a05c2cf29897",
+      "notes": "- Trang Google của trận đấu / CLB mở trong cửa sổ nổi phóng ra từ chỗ chạm, thanh trên thu gọn, chữ nhỏ lại cho vừa"
     }
   ]
 }
