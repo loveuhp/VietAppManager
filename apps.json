@@ -54,11 +54,11 @@
       "id": "viethub",
       "name": "VietHub by HuyArs",
       "package": "com.vikey.hub",
-      "versionCode": 327,
-      "versionName": "9.5 (build 327)",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v9.5-build-327-327/viethub-9.5-build-327-327.apk",
-      "sha256": "d380cd612cdfb73966b196a96de75ef37839cf8c5f485b15d7910d8764cab138",
-      "notes": "- Cửa sổ xem trận đấu: chỉ còn nội dung trận đấu / CLB, ẩn đầu trang Google, tin bài và kết quả tìm kiếm web\n- Cửa sổ xem trận đấu có cùng kích thước với cửa sổ Đội hình"
+      "versionCode": 328,
+      "versionName": "9.6 (build 328)",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v9.6-build-328-328/viethub-9.6-build-328-328.apk",
+      "sha256": "006af6a0d97e2723183759d2937b7193651ccc699bb914dcee12be650a382c2e",
+      "notes": "- Cửa sổ xem trận đấu: ẩn thêm tin bài, \"Tin bài hàng đầu\" và mọi mục dẫn ra trang báo ngoài"
     }
   ]
 }
