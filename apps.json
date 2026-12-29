@@ -54,11 +54,11 @@
       "id": "viethub",
       "name": "VietHub by HuyArs",
       "package": "com.vikey.hub",
-      "versionCode": 314,
-      "versionName": "7.8 (build 314)",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v7.8-build-314-314/viethub-7.8-build-314-314.apk",
-      "sha256": "ebfea110ff240bf4ab7ac14fbd5d888882a5d2d4bda3894ba828fd286fe28a06",
-      "notes": "- Thêm nguồn ảnh cầu thủ TheSportsDB cho CLB ngoài Anh; ảnh hiện dần từng người (nguồn miễn phí giới hạn 30 lượt/phút)\n- Đội hình và Ghi bàn chỉ tải ảnh những người đang xem, không tải cả đội"
+      "versionCode": 316,
+      "versionName": "7.10 (build 316)",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v7.10-build-316-316/viethub-7.10-build-316-316.apk",
+      "sha256": "ed85d9eb901bcf0ef65b890bf5ded481a3f9241bd283ea041871a312c317ec17",
+      "notes": "- Sửa lỗi hết bộ nhớ (app báo \"vừa gặp lỗi\"): giảm mạnh RAM giữ dữ liệu đội hình và lịch đấu"
     }
   ]
 }
