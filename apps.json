@@ -41,16 +41,6 @@
       "notes": "- Sửa lỗi không hiện changelog trong VietApps.\n- Sửa lỗi mất mạng khi mở app thì 12 giờ sau mới tự kiểm tra cập nhật lại."
     },
     {
-      "id": "viethub",
-      "name": "VietHub by HuyArs",
-      "package": "com.vikey.hub",
-      "versionCode": 320,
-      "versionName": "7.14 (build 320)",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v7.14-build-320-320/viethub-7.14-build-320-320.apk",
-      "sha256": "328d507988c5e94c1e9db569bc9922d98e20407b2b983eac483c1397b1bdb676",
-      "notes": "- Tải dữ liệu trận, đội hình và ảnh cầu thủ song song\n- Ảnh: tải 3 đội cùng lúc từ FPL, UEFA, Wikipedia trước; nguồn chậm TheSportsDB tìm bù sau"
-    },
-    {
       "id": "vietkey",
       "name": "VietKey by HuyArs",
       "package": "com.vikey.keyboard",
@@ -59,6 +49,16 @@
       "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietkey-v4.0-build-169-169/vietkey-4.0-build-169-169.apk",
       "sha256": "098396fb2f3202085a6ea231eca59b35b710d5fa0275526cbdd8ca17b27ca2f4",
       "notes": "VietKey · build 169\n- Đoán tiếng Anh theo ngữ cảnh: sau 2 từ tiếng Anh, giữ nguyên từ như \"of\", \"this\" (bật/tắt trong Cài đặt).\n- Sửa Telex: gõ được \"huơ\", \"khuơ\"; dungd ra \"đung\", caua ra \"câu\"; \"data\" được trả lại đúng.\n\n---\nBản dựng tự động: build 169, commit 9783d8f."
+    },
+    {
+      "id": "viethub",
+      "name": "VietHub by HuyArs",
+      "package": "com.vikey.hub",
+      "versionCode": 322,
+      "versionName": "8.5 (build 322)",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v8.5-build-322-322/viethub-8.5-build-322-322.apk",
+      "sha256": "f99767156206a84de191f80584ea59687d0ad475d335ddb1aabf41f7afbfe4b7",
+      "notes": "- Bỏ mục \"Ảnh cầu thủ\" trong Cài đặt Bóng Đá, xoá toàn bộ ảnh cầu thủ đã lưu trước đây\n- Ảnh cầu thủ chỉ tải ngầm cho CLB yêu thích, không hiện tiến trình hay chú thích; đội khác không tải, không hiện ảnh\n- Dữ liệu trận đấu tự tải liên tục (15 phút một lượt), chạy riêng, không phụ thuộc đội hình và ảnh"
     }
   ]
 }
