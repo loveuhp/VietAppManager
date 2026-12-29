@@ -54,11 +54,11 @@
       "id": "viethub",
       "name": "VietHub by HuyArs",
       "package": "com.vikey.hub",
-      "versionCode": 325,
-      "versionName": "9.2 (build 325)",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v9.2-build-325-325/viethub-9.2-build-325-325.apk",
-      "sha256": "b26268aff9a795ddefc02b90758391c48f8bf7a8ca586e977faf3c1947d46386",
-      "notes": "- Cửa sổ trang Google: nội dung cách viền một khoảng nhỏ, bo góc đồng bộ giao diện\n- Tiêu đề cửa sổ nằm giữa, in đậm; bỏ nút Chrome và Tải lại (vẫn kéo xuống để tải lại)"
+      "versionCode": 326,
+      "versionName": "9.3 (build 326)",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v9.3-build-326-326/viethub-9.3-build-326-326.apk",
+      "sha256": "2062cc07f20bb0a06b55dc4bb2d2dd5933fe3d63f2c75913ac14314213a0f544",
+      "notes": "- Vào tab / đổi giải: cuộn ngay đến vòng sắp thi đấu; vòng cũ chỉ giữ 1 vòng gần nhất (bấm nút để xem thêm)\n- Phong độ chỉ hiện ở vòng hiện tại, áp dụng cho cả La Liga, Serie A, Bundesliga, Ligue 1\n- C1 lấy từ nguồn dự phòng: chia lại theo từng lượt thay vì gộp chung một nhóm \"Khác\""
     }
   ]
 }
