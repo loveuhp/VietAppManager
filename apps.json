@@ -54,11 +54,11 @@
       "id": "viethub",
       "name": "VietHub by HuyArs",
       "package": "com.vikey.hub",
-      "versionCode": 324,
-      "versionName": "9.1 (build 324)",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v9.1-build-324-324/viethub-9.1-build-324-324.apk",
-      "sha256": "004a847f60eecf64085f7976e46c4ef99e5777e468d2a572a8b0a05c2cf29897",
-      "notes": "- Trang Google của trận đấu / CLB mở trong cửa sổ nổi phóng ra từ chỗ chạm, thanh trên thu gọn, chữ nhỏ lại cho vừa"
+      "versionCode": 325,
+      "versionName": "9.2 (build 325)",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v9.2-build-325-325/viethub-9.2-build-325-325.apk",
+      "sha256": "b26268aff9a795ddefc02b90758391c48f8bf7a8ca586e977faf3c1947d46386",
+      "notes": "- Cửa sổ trang Google: nội dung cách viền một khoảng nhỏ, bo góc đồng bộ giao diện\n- Tiêu đề cửa sổ nằm giữa, in đậm; bỏ nút Chrome và Tải lại (vẫn kéo xuống để tải lại)"
     }
   ]
 }
