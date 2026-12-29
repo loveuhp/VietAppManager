@@ -54,11 +54,11 @@
       "id": "viethub",
       "name": "VietHub by HuyArs",
       "package": "com.vikey.hub",
-      "versionCode": 329,
-      "versionName": "9.7 (build 329)",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v9.7-build-329-329/viethub-9.7-build-329-329.apk",
-      "sha256": "599c64267e861a42c805ac25803a6fb752e79bc985feeb1275cc207b46082d42",
-      "notes": "- Cửa sổ xem trận đấu: hiện lại đầy đủ nội dung trang, chỉ ẩn logo, ô tìm kiếm và hàng tab của Google\n- Ẩn phần đầu Google ngay từ khi mở cửa sổ, không còn nháy sau khi tải xong"
+      "versionCode": 330,
+      "versionName": "9.8 (build 330)",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v9.8-build-330-330/viethub-9.8-build-330-330.apk",
+      "sha256": "c63abfb98ab76af921ef38cda23fe0a9b807df016745e2a2963b1051466ad1e7",
+      "notes": "- Mail: sửa tệp đính kèm tên dài bị mất đuôi (.docx...) khiến ứng dụng khác không mở được\n- Mail: xem trước Word đọc được thêm chữ trong hộp văn bản, tệp xuất từ phần mềm khác (kể cả \"Word\" thực chất là HTML)\n- Mail: tệp Word có mật khẩu hoặc là RTF hiện rõ lý do không xem trước được"
     }
   ]
 }
