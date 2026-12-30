@@ -54,11 +54,11 @@
       "id": "viethub",
       "name": "VietHub by HuyArs",
       "package": "com.vikey.hub",
-      "versionCode": 337,
-      "versionName": "10.3 (build 337)",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v10.3-build-337-337/viethub-10.3-build-337-337.apk",
-      "sha256": "ee54728dcea9f4a89d35a7c29b8b5f78229de782411fe76e659b5c216990bbba",
-      "notes": "- Cửa sổ xem trận đấu / CLB: hiệu ứng giọt nước, loang ra từ điểm chạm và khi đóng co thành giọt rơi về biểu tượng trên thanh Tab."
+      "versionCode": 338,
+      "versionName": "10.4 (build 338)",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v10.4-build-338-338/viethub-10.4-build-338-338.apk",
+      "sha256": "240236273fa82dfb02fc8401787220f080a2e7a69dfc1661aa18ca1a1675e451",
+      "notes": "- Cửa sổ xem trận đấu / CLB: khi đóng được hút về đúng biểu tượng Tab kiểu Dock macOS, thay cho giọt nước rơi."
     }
   ]
 }
