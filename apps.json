@@ -54,11 +54,11 @@
       "id": "viethub",
       "name": "VietHub by HuyArs",
       "package": "com.vikey.hub",
-      "versionCode": 335,
-      "versionName": "10.1 (build 335)",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v10.1-build-335-335/viethub-10.1-build-335-335.apk",
-      "sha256": "93084ed5d54aa75233b7f9852d13e703240ead5c804ac3445b5930e4f531f7d8",
-      "notes": "- Mail: xem PDF mở ngay, không còn chờ dựng từng trang; trang được dựng khi cuộn tới, chụm hai ngón hoặc chạm đúp để phóng to và vẫn nét.\n- Mail: xem trước Word sát bản gốc hơn: phông kiểu Times New Roman đóng gói sẵn, đầu trang / chân trang, tách trang tại chỗ ngắt trang, điểm dừng tab và dòng chấm chừa chỗ điền."
+      "versionCode": 336,
+      "versionName": "10.2 (build 336)",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v10.2-build-336-336/viethub-10.2-build-336-336.apk",
+      "sha256": "e33c04d911d2c403ce3555a7cb5f9c01c7fad1bc890f2e3d4e69668542e5a4d8",
+      "notes": "- Mail: sửa xem trước Word bị tràn dòng ra ngoài trang (dòng gạch đầu dòng có tab) làm cả trang bị thu nhỏ; dòng dài tự xuống dòng và thụt treo đúng."
     }
   ]
 }
