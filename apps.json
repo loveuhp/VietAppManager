@@ -54,11 +54,11 @@
       "id": "viethub",
       "name": "VietHub by HuyArs",
       "package": "com.vikey.hub",
-      "versionCode": 333,
-      "versionName": "9.11 (build 333)",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v9.11-build-333-333/viethub-9.11-build-333-333.apk",
-      "sha256": "d85c843e547fb46641c58a02066394c5142d408e03f84c8a09879a2fb4775906",
-      "notes": "- Thông báo trận đấu: hiện rõ trạng thái chạy nền (✓ Ổn / Cần bật), giống mục Sức khỏe ứng dụng.\n- Bỏ tuỳ chọn \"Ưu tiên API Ninjas trước ESPN\"; API Ninjas chỉ làm nguồn dự phòng.\n- Ghi rõ mỗi nhóm nguồn tỉ số áp dụng cho những giải nào."
+      "versionCode": 334,
+      "versionName": "10.0 (build 334)",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v10.0-build-334-334/viethub-10.0-build-334-334.apk",
+      "sha256": "925a756d0b51f47411697b0dfbcdb885367ed1efd5365ff11c48318d10379937",
+      "notes": "- Mã hoá (AES-256, khoá giữ trong Android Keystore) thông báo, tin nhắn, thư, tệp đính kèm, ảnh trong tin, thư chờ gửi, danh bạ Exchange và nhật ký chẩn đoán. Dữ liệu cũ tự được mã hoá khi mở bản mới.\n- Cài đặt > Hệ thống > Bảo mật: khoá ứng dụng bằng mã 6 số, tuỳ chọn mở bằng vân tay, chọn thời gian khoá lại."
     }
   ]
 }
