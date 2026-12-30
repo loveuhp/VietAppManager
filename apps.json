@@ -54,11 +54,11 @@
       "id": "viethub",
       "name": "VietHub by HuyArs",
       "package": "com.vikey.hub",
-      "versionCode": 351,
-      "versionName": "11.3 (build 351)",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v11.3-build-351-351/viethub-11.3-build-351-351.apk",
-      "sha256": "b9681d31f92f0ab56a0aecde5714e639996ff94e341a10c355416752b8397a1d",
-      "notes": "- Cửa sổ Đội hình: kéo cao lên trên và xuống dưới, cùng khung với cửa sổ web.\n- Bóng đá > Ghi bàn, Kiến tạo: chạm vào cầu thủ để mở Google trong cửa sổ nổi."
+      "versionCode": 354,
+      "versionName": "11.6 (build 354)",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v11.6-build-354-354/viethub-11.6-build-354-354.apk",
+      "sha256": "3f05786451e5fa8dbdb7105b9ef5ac6115d5f3d9bbb959225ebbc3679e1279bd",
+      "notes": "- Cửa sổ Đội hình: sân kéo dài kín khung, cầu thủ to hơn."
     }
   ]
 }
