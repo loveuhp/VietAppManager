@@ -54,11 +54,11 @@
       "id": "viethub",
       "name": "VietHub by HuyArs",
       "package": "com.vikey.hub",
-      "versionCode": 342,
-      "versionName": "10.8 (build 342)",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v10.8-build-342-342/viethub-10.8-build-342-342.apk",
-      "sha256": "42863362354c62d71591a8607eddb3b6ab0b938174bf66f5bda92f8c4742ed08",
-      "notes": "- Cửa sổ xem trận đấu: trang dừng ở cuối mục Bị thương và treo giò, ẩn phần tin tức, video phía dưới; không nhận ra trang thì hiện đầy đủ."
+      "versionCode": 343,
+      "versionName": "10.9 (build 343)",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v10.9-build-343-343/viethub-10.9-build-343-343.apk",
+      "sha256": "36e12149a78828123f1935de622e9a402a672fc9fcbe068ec8d4350f98766a67",
+      "notes": "- Tạm thời: nhấn giữ tiêu đề cửa sổ trận đấu để gửi tệp cấu trúc trang, dùng chỉnh chỗ cắt."
     }
   ]
 }
