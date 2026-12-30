@@ -54,11 +54,11 @@
       "id": "viethub",
       "name": "VietHub by HuyArs",
       "package": "com.vikey.hub",
-      "versionCode": 334,
-      "versionName": "10.0 (build 334)",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v10.0-build-334-334/viethub-10.0-build-334-334.apk",
-      "sha256": "925a756d0b51f47411697b0dfbcdb885367ed1efd5365ff11c48318d10379937",
-      "notes": "- Mã hoá (AES-256, khoá giữ trong Android Keystore) thông báo, tin nhắn, thư, tệp đính kèm, ảnh trong tin, thư chờ gửi, danh bạ Exchange và nhật ký chẩn đoán. Dữ liệu cũ tự được mã hoá khi mở bản mới.\n- Cài đặt > Hệ thống > Bảo mật: khoá ứng dụng bằng mã 6 số, tuỳ chọn mở bằng vân tay, chọn thời gian khoá lại."
+      "versionCode": 335,
+      "versionName": "10.1 (build 335)",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v10.1-build-335-335/viethub-10.1-build-335-335.apk",
+      "sha256": "93084ed5d54aa75233b7f9852d13e703240ead5c804ac3445b5930e4f531f7d8",
+      "notes": "- Mail: xem PDF mở ngay, không còn chờ dựng từng trang; trang được dựng khi cuộn tới, chụm hai ngón hoặc chạm đúp để phóng to và vẫn nét.\n- Mail: xem trước Word sát bản gốc hơn: phông kiểu Times New Roman đóng gói sẵn, đầu trang / chân trang, tách trang tại chỗ ngắt trang, điểm dừng tab và dòng chấm chừa chỗ điền."
     }
   ]
 }
