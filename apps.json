@@ -54,11 +54,11 @@
       "id": "viethub",
       "name": "VietHub by HuyArs",
       "package": "com.vikey.hub",
-      "versionCode": 346,
-      "versionName": "10.12 (build 346)",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v10.12-build-346-346/viethub-10.12-build-346-346.apk",
-      "sha256": "4a4541c64fad7a3f846fc1d97fb44043ca4f065388e9567aea52e61da8fd725d",
-      "notes": "- Cửa sổ CLB: cắt gọn giống cửa sổ trận đấu, ẩn video, tin web và mục tìm kiếm liên quan. Tạm thời nhấn giữ tiêu đề để gửi tệp cấu trúc trang."
+      "versionCode": 347,
+      "versionName": "10.13 (build 347)",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v10.13-build-347-347/viethub-10.13-build-347-347.apk",
+      "sha256": "39158239b975c9b5f4677581bd9f31e6da4737743a935656b716549d32fe5a4d",
+      "notes": "- Thanh Tab: biểu tượng Bóng đá là quả bóng 3D quay liên tục."
     }
   ]
 }
