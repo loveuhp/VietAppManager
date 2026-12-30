@@ -54,11 +54,11 @@
       "id": "vietlunar",
       "name": "VietLunar by HuyArs",
       "package": "vn.huy.amlich",
-      "versionCode": 80,
-      "versionName": "8.0",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietlunar-v8.0-80/vietlunar-8.0-80.apk",
-      "sha256": "5491074544e907101b9e7233a155e1219d76cb0179e9a5ab62bdc376addfb30c",
-      "notes": "- Chi tiết ngày có thêm giờ tốt / xấu, ngày hoàng đạo / hắc đạo, trực và việc nên làm / nên tránh.\n- Cài đặt: tiêu đề nằm giữa, cố định khi cuộn.\n- Ô xem trước hiện đúng widget và đổi ngay khi chỉnh cài đặt."
+      "versionCode": 81,
+      "versionName": "8.1",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietlunar-v8.1-81/vietlunar-8.1-81.apk",
+      "sha256": "4c3fd3a50d21e7fd286dec0c4e94be7a93739f1e7efd85463286534d8a88dccd",
+      "notes": "- Chi tiết ngày gọn hơn, các phần ngăn cách bằng đường kẻ mờ.\n- Cài đặt: thêm khoảng cách giữa vùng cố định và phần cuộn, widget xem trước có lề trên dưới."
     }
   ]
 }
