@@ -54,11 +54,11 @@
       "id": "viethub",
       "name": "VietHub by HuyArs",
       "package": "com.vikey.hub",
-      "versionCode": 349,
-      "versionName": "11.1 (build 349)",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v11.1-build-349-349/viethub-11.1-build-349-349.apk",
-      "sha256": "3903c9c804fb75f70de1b1a155cc48c22ea09c25d51a782686a73e80c2f13f27",
-      "notes": "- Bóng đá > Đội hình: thu ngắn sân cho vừa màn hình điện thoại.\n- Thu nhỏ áo cầu thủ và nhãn tên cho đỡ chật."
+      "versionCode": 350,
+      "versionName": "11.2 (build 350)",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v11.2-build-350-350/viethub-11.2-build-350-350.apk",
+      "sha256": "f38d866f0ac6b98263eb862f28f4668b33c613c937b36a99683fbe7cfbca6f37",
+      "notes": "- Bóng đá > Đội hình: áo cầu thủ cùng một cỡ ở mọi trận, mọi sơ đồ và cả hai đội; kích thước sân giữ nguyên."
     }
   ]
 }
