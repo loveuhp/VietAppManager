@@ -54,11 +54,11 @@
       "id": "viethub",
       "name": "VietHub by HuyArs",
       "package": "com.vikey.hub",
-      "versionCode": 343,
-      "versionName": "10.9 (build 343)",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v10.9-build-343-343/viethub-10.9-build-343-343.apk",
-      "sha256": "36e12149a78828123f1935de622e9a402a672fc9fcbe068ec8d4350f98766a67",
-      "notes": "- Tạm thời: nhấn giữ tiêu đề cửa sổ trận đấu để gửi tệp cấu trúc trang, dùng chỉnh chỗ cắt."
+      "versionCode": 345,
+      "versionName": "10.11 (build 345)",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v10.11-build-345-345/viethub-10.11-build-345-345.apk",
+      "sha256": "631db80eb83db7106e0468eb7f55908c418a0dbe53e2e17096cd836b0c5f5716",
+      "notes": "- Cửa sổ trận đấu: chỉ giữ số liệu trận (diễn biến, đội hình, bảng xếp hạng, thống kê, chấn thương); ẩn video, tin web, mục tìm kiếm liên quan và chân trang."
     }
   ]
 }
