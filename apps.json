@@ -54,11 +54,11 @@
       "id": "viethub",
       "name": "VietHub by HuyArs",
       "package": "com.vikey.hub",
-      "versionCode": 350,
-      "versionName": "11.2 (build 350)",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v11.2-build-350-350/viethub-11.2-build-350-350.apk",
-      "sha256": "f38d866f0ac6b98263eb862f28f4668b33c613c937b36a99683fbe7cfbca6f37",
-      "notes": "- Bóng đá > Đội hình: áo cầu thủ cùng một cỡ ở mọi trận, mọi sơ đồ và cả hai đội; kích thước sân giữ nguyên."
+      "versionCode": 351,
+      "versionName": "11.3 (build 351)",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v11.3-build-351-351/viethub-11.3-build-351-351.apk",
+      "sha256": "b9681d31f92f0ab56a0aecde5714e639996ff94e341a10c355416752b8397a1d",
+      "notes": "- Cửa sổ Đội hình: kéo cao lên trên và xuống dưới, cùng khung với cửa sổ web.\n- Bóng đá > Ghi bàn, Kiến tạo: chạm vào cầu thủ để mở Google trong cửa sổ nổi."
     }
   ]
 }
