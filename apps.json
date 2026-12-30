@@ -54,11 +54,11 @@
       "id": "vietlunar",
       "name": "VietLunar by HuyArs",
       "package": "vn.huy.amlich",
-      "versionCode": 73,
-      "versionName": "7.3",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietlunar-v7.3-73/vietlunar-7.3-73.apk",
-      "sha256": "a6d28630d8958e3c61d344b4c6f0cca1d2f8ebf840e73ed1fcd56791d6f968cc",
-      "notes": "- Sửa lỗi không hiện changelog trong VietApps.\n- Sửa lỗi mất mạng khi mở app thì 12 giờ sau mới tự kiểm tra cập nhật lại."
+      "versionCode": 74,
+      "versionName": "7.4",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietlunar-v7.4-74/vietlunar-7.4-74.apk",
+      "sha256": "d158efc6def4752e78ff16777f48ccb402c7eae8b0e1714a6c9ca67a0df33212",
+      "notes": "- Gỡ toàn bộ tính năng tỉ số bóng đá.\n- Kiểu Phẳng: chỉnh được mức đổ bóng widget từ 0 đến 100%.\n- Sửa ghi chú cập nhật vẫn hiện nội dung bản cũ."
     }
   ]
 }
