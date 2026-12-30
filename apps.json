@@ -31,16 +31,6 @@
       "notes": "- Sửa lỗi khi cập nhật nhiều ứng dụng cùng lúc: các app được cài lần lượt, không đè hộp thoại của nhau."
     },
     {
-      "id": "vietlunar",
-      "name": "VietLunar by HuyArs",
-      "package": "vn.huy.amlich",
-      "versionCode": 50,
-      "versionName": "5.0",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietlunar-v5.0-50/vietlunar-5.0-50.apk",
-      "sha256": "0a42f303a162f56ac20abba9918b7816522ed5a3c052c44df214faa2d92c5f21",
-      "notes": "- Sửa lỗi không hiện changelog trong VietApps.\n- Sửa lỗi mất mạng khi mở app thì 12 giờ sau mới tự kiểm tra cập nhật lại."
-    },
-    {
       "id": "vietkey",
       "name": "VietKey by HuyArs",
       "package": "com.vikey.keyboard",
@@ -59,6 +49,16 @@
       "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v9.9-build-331-331/viethub-9.9-build-331-331.apk",
       "sha256": "6d97f477d519881055988bfe8c6bca9d308e85b5816a3fb5e481216a1bf38a13",
       "notes": "- Mail: xem trước Word giữ định dạng gốc (khổ trang, căn lề, phông và cỡ chữ, thụt dòng, đánh số, bảng và viền, ảnh đúng cỡ)"
+    },
+    {
+      "id": "vietlunar",
+      "name": "VietLunar by HuyArs",
+      "package": "vn.huy.amlich",
+      "versionCode": 60,
+      "versionName": "6.0",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietlunar-v6.0-60/vietlunar-6.0-60.apk",
+      "sha256": "09e31f76f17425c186ae16b83a9045e7e6c4c17cd57adb178fa73d241cc61205",
+      "notes": "- Sửa lỗi không hiện changelog trong VietApps.\n- Sửa lỗi mất mạng khi mở app thì 12 giờ sau mới tự kiểm tra cập nhật lại."
     }
   ]
 }
