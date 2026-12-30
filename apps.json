@@ -54,11 +54,11 @@
       "id": "vietlunar",
       "name": "VietLunar by HuyArs",
       "package": "vn.huy.amlich",
-      "versionCode": 81,
-      "versionName": "8.1",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietlunar-v8.1-81/vietlunar-8.1-81.apk",
-      "sha256": "4c3fd3a50d21e7fd286dec0c4e94be7a93739f1e7efd85463286534d8a88dccd",
-      "notes": "- Chi tiết ngày gọn hơn, các phần ngăn cách bằng đường kẻ mờ.\n- Cài đặt: thêm khoảng cách giữa vùng cố định và phần cuộn, widget xem trước có lề trên dưới."
+      "versionCode": 82,
+      "versionName": "8.2",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietlunar-v8.2-82/vietlunar-8.2-82.apk",
+      "sha256": "af45951a065ea51159adfe0023aef42eab31d880b40b236729d7175e42d1bbff",
+      "notes": "- Lịch tháng thấp hơn để thấy được thanh công cụ phía dưới."
     }
   ]
 }
