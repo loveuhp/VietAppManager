@@ -54,11 +54,11 @@
       "id": "viethub",
       "name": "VietHub by HuyArs",
       "package": "com.vikey.hub",
-      "versionCode": 348,
-      "versionName": "11.0 (build 348)",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v11.0-build-348-348/viethub-11.0-build-348-348.apk",
-      "sha256": "2964fdfb9c3502a81c9b53aa7a5badc4f39a8f4fa52eb8aae588f7521dbf1223",
-      "notes": "- Bóng đá > Đội hình: sân phối cảnh mới, thiết kế lại khung thành hai bên nằm ngoài vạch cuối sân.\n- Cầu thủ hiển thị bằng áo đấu theo màu CLB mùa 2026/27; đội khách tự đổi áo khi trùng màu đội nhà."
+      "versionCode": 349,
+      "versionName": "11.1 (build 349)",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v11.1-build-349-349/viethub-11.1-build-349-349.apk",
+      "sha256": "3903c9c804fb75f70de1b1a155cc48c22ea09c25d51a782686a73e80c2f13f27",
+      "notes": "- Bóng đá > Đội hình: thu ngắn sân cho vừa màn hình điện thoại.\n- Thu nhỏ áo cầu thủ và nhãn tên cho đỡ chật."
     }
   ]
 }
