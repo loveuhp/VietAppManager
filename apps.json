@@ -54,11 +54,11 @@
       "id": "viethub",
       "name": "VietHub by HuyArs",
       "package": "com.vikey.hub",
-      "versionCode": 336,
-      "versionName": "10.2 (build 336)",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v10.2-build-336-336/viethub-10.2-build-336-336.apk",
-      "sha256": "e33c04d911d2c403ce3555a7cb5f9c01c7fad1bc890f2e3d4e69668542e5a4d8",
-      "notes": "- Mail: sửa xem trước Word bị tràn dòng ra ngoài trang (dòng gạch đầu dòng có tab) làm cả trang bị thu nhỏ; dòng dài tự xuống dòng và thụt treo đúng."
+      "versionCode": 337,
+      "versionName": "10.3 (build 337)",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v10.3-build-337-337/viethub-10.3-build-337-337.apk",
+      "sha256": "ee54728dcea9f4a89d35a7c29b8b5f78229de782411fe76e659b5c216990bbba",
+      "notes": "- Cửa sổ xem trận đấu / CLB: hiệu ứng giọt nước, loang ra từ điểm chạm và khi đóng co thành giọt rơi về biểu tượng trên thanh Tab."
     }
   ]
 }
