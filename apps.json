@@ -54,11 +54,11 @@
       "id": "viethub",
       "name": "VietHub by HuyArs",
       "package": "com.vikey.hub",
-      "versionCode": 340,
-      "versionName": "10.6 (build 340)",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v10.6-build-340-340/viethub-10.6-build-340-340.apk",
-      "sha256": "d7f964591a1a4ec54577224915d423c628803d30f20596ce0a0848a03d648a1e",
-      "notes": "- Cửa sổ xem trận đấu / CLB: dùng lại hiệu ứng như cửa sổ Đội hình, nở ra từ nút vừa bấm và đóng thì thu về đúng nút đó."
+      "versionCode": 341,
+      "versionName": "10.7 (build 341)",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v10.7-build-341-341/viethub-10.7-build-341-341.apk",
+      "sha256": "8a8c29e7c7fe0e6e47ef9cfa01ff6bc9cdab0c804d37b4bfc15161c1033cbc89",
+      "notes": "- Cửa sổ xem trận đấu / CLB: rộng bằng nội dung màn chính, cao thêm (trên thẳng thẻ tiêu đề, dưới thẳng thanh Tab)."
     }
   ]
 }
