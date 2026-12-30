@@ -54,11 +54,11 @@
       "id": "viethub",
       "name": "VietHub by HuyArs",
       "package": "com.vikey.hub",
-      "versionCode": 347,
-      "versionName": "10.13 (build 347)",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v10.13-build-347-347/viethub-10.13-build-347-347.apk",
-      "sha256": "39158239b975c9b5f4677581bd9f31e6da4737743a935656b716549d32fe5a4d",
-      "notes": "- Thanh Tab: biểu tượng Bóng đá là quả bóng 3D quay liên tục."
+      "versionCode": 348,
+      "versionName": "11.0 (build 348)",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v11.0-build-348-348/viethub-11.0-build-348-348.apk",
+      "sha256": "2964fdfb9c3502a81c9b53aa7a5badc4f39a8f4fa52eb8aae588f7521dbf1223",
+      "notes": "- Bóng đá > Đội hình: sân phối cảnh mới, thiết kế lại khung thành hai bên nằm ngoài vạch cuối sân.\n- Cầu thủ hiển thị bằng áo đấu theo màu CLB mùa 2026/27; đội khách tự đổi áo khi trùng màu đội nhà."
     }
   ]
 }
