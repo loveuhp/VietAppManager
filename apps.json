@@ -54,11 +54,11 @@
       "id": "viethub",
       "name": "VietHub by HuyArs",
       "package": "com.vikey.hub",
-      "versionCode": 332,
-      "versionName": "9.10 (build 332)",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v9.10-build-332-332/viethub-9.10-build-332-332.apk",
-      "sha256": "3676a905aff504745d920dfcf2a14ce0642763cf139be81cad89b072823419a0",
-      "notes": "- Dữ liệu trận đấu chỉ tải mục có thay đổi (chưa có, có trận đang đá hoặc vừa đá xong, hoặc bản lưu đã cũ), không tải lại toàn bộ mỗi lượt.\n- Không còn gì mới thì Cài đặt báo \"Đã mới nhất, không còn gì cần tải\" kèm giờ kiểm tra, giống mục Đội hình.\n- Lượt tải định kỳ bị hệ thống dừng giữa chừng được hẹn chạy tiếp sớm."
+      "versionCode": 333,
+      "versionName": "9.11 (build 333)",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v9.11-build-333-333/viethub-9.11-build-333-333.apk",
+      "sha256": "d85c843e547fb46641c58a02066394c5142d408e03f84c8a09879a2fb4775906",
+      "notes": "- Thông báo trận đấu: hiện rõ trạng thái chạy nền (✓ Ổn / Cần bật), giống mục Sức khỏe ứng dụng.\n- Bỏ tuỳ chọn \"Ưu tiên API Ninjas trước ESPN\"; API Ninjas chỉ làm nguồn dự phòng.\n- Ghi rõ mỗi nhóm nguồn tỉ số áp dụng cho những giải nào."
     }
   ]
 }
