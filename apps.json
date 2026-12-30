@@ -41,16 +41,6 @@
       "notes": "VietKey · build 169\n- Đoán tiếng Anh theo ngữ cảnh: sau 2 từ tiếng Anh, giữ nguyên từ như \"of\", \"this\" (bật/tắt trong Cài đặt).\n- Sửa Telex: gõ được \"huơ\", \"khuơ\"; dungd ra \"đung\", caua ra \"câu\"; \"data\" được trả lại đúng.\n\n---\nBản dựng tự động: build 169, commit 9783d8f."
     },
     {
-      "id": "viethub",
-      "name": "VietHub by HuyArs",
-      "package": "com.vikey.hub",
-      "versionCode": 331,
-      "versionName": "9.9 (build 331)",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v9.9-build-331-331/viethub-9.9-build-331-331.apk",
-      "sha256": "6d97f477d519881055988bfe8c6bca9d308e85b5816a3fb5e481216a1bf38a13",
-      "notes": "- Mail: xem trước Word giữ định dạng gốc (khổ trang, căn lề, phông và cỡ chữ, thụt dòng, đánh số, bảng và viền, ảnh đúng cỡ)"
-    },
-    {
       "id": "vietlunar",
       "name": "VietLunar by HuyArs",
       "package": "vn.huy.amlich",
@@ -59,6 +49,16 @@
       "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietlunar-v8.2-82/vietlunar-8.2-82.apk",
       "sha256": "af45951a065ea51159adfe0023aef42eab31d880b40b236729d7175e42d1bbff",
       "notes": "- Lịch tháng thấp hơn để thấy được thanh công cụ phía dưới."
+    },
+    {
+      "id": "viethub",
+      "name": "VietHub by HuyArs",
+      "package": "com.vikey.hub",
+      "versionCode": 332,
+      "versionName": "9.10 (build 332)",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v9.10-build-332-332/viethub-9.10-build-332-332.apk",
+      "sha256": "3676a905aff504745d920dfcf2a14ce0642763cf139be81cad89b072823419a0",
+      "notes": "- Dữ liệu trận đấu chỉ tải mục có thay đổi (chưa có, có trận đang đá hoặc vừa đá xong, hoặc bản lưu đã cũ), không tải lại toàn bộ mỗi lượt.\n- Không còn gì mới thì Cài đặt báo \"Đã mới nhất, không còn gì cần tải\" kèm giờ kiểm tra, giống mục Đội hình.\n- Lượt tải định kỳ bị hệ thống dừng giữa chừng được hẹn chạy tiếp sớm."
     }
   ]
 }
