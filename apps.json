@@ -54,11 +54,11 @@
       "id": "vietlunar",
       "name": "VietLunar by HuyArs",
       "package": "vn.huy.amlich",
-      "versionCode": 74,
-      "versionName": "7.4",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietlunar-v7.4-74/vietlunar-7.4-74.apk",
-      "sha256": "d158efc6def4752e78ff16777f48ccb402c7eae8b0e1714a6c9ca67a0df33212",
-      "notes": "- Gỡ toàn bộ tính năng tỉ số bóng đá.\n- Kiểu Phẳng: chỉnh được mức đổ bóng widget từ 0 đến 100%.\n- Sửa ghi chú cập nhật vẫn hiện nội dung bản cũ."
+      "versionCode": 80,
+      "versionName": "8.0",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietlunar-v8.0-80/vietlunar-8.0-80.apk",
+      "sha256": "5491074544e907101b9e7233a155e1219d76cb0179e9a5ab62bdc376addfb30c",
+      "notes": "- Chi tiết ngày có thêm giờ tốt / xấu, ngày hoàng đạo / hắc đạo, trực và việc nên làm / nên tránh.\n- Cài đặt: tiêu đề nằm giữa, cố định khi cuộn.\n- Ô xem trước hiện đúng widget và đổi ngay khi chỉnh cài đặt."
     }
   ]
 }
