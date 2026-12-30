@@ -54,11 +54,11 @@
       "id": "viethub",
       "name": "VietHub by HuyArs",
       "package": "com.vikey.hub",
-      "versionCode": 345,
-      "versionName": "10.11 (build 345)",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v10.11-build-345-345/viethub-10.11-build-345-345.apk",
-      "sha256": "631db80eb83db7106e0468eb7f55908c418a0dbe53e2e17096cd836b0c5f5716",
-      "notes": "- Cửa sổ trận đấu: chỉ giữ số liệu trận (diễn biến, đội hình, bảng xếp hạng, thống kê, chấn thương); ẩn video, tin web, mục tìm kiếm liên quan và chân trang."
+      "versionCode": 346,
+      "versionName": "10.12 (build 346)",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v10.12-build-346-346/viethub-10.12-build-346-346.apk",
+      "sha256": "4a4541c64fad7a3f846fc1d97fb44043ca4f065388e9567aea52e61da8fd725d",
+      "notes": "- Cửa sổ CLB: cắt gọn giống cửa sổ trận đấu, ẩn video, tin web và mục tìm kiếm liên quan. Tạm thời nhấn giữ tiêu đề để gửi tệp cấu trúc trang."
     }
   ]
 }
