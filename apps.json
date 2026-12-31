@@ -54,11 +54,11 @@
       "id": "viethub",
       "name": "VietHub by HuyArs",
       "package": "com.vikey.hub",
-      "versionCode": 357,
-      "versionName": "11.9 (build 357)",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v11.9-build-357-357/viethub-11.9-build-357-357.apk",
-      "sha256": "7e55c30df9556514fd08fd91b5ec7ff1083c42eed110be4c9b2cf09f0189b82e",
-      "notes": "- Sửa lỗi: mở app không còn làm thông báo tin chưa đọc cũ nổi lại."
+      "versionCode": 358,
+      "versionName": "11.10 (build 358)",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v11.10-build-358-358/viethub-11.10-build-358-358.apk",
+      "sha256": "2f8fe2101a15b5b04a35bd6695a34c5d6aaaa3bcec0cdc39d6da26e996f59e9e",
+      "notes": "- Bảng xếp hạng: thu hẹp cột để thấy đến cột Điểm trong một màn hình, in đậm tiêu đề, mở tab BXH từ đầu bảng."
     }
   ]
 }
