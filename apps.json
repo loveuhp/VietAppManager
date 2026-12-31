@@ -54,11 +54,11 @@
       "id": "viethub",
       "name": "VietHub by HuyArs",
       "package": "com.vikey.hub",
-      "versionCode": 356,
-      "versionName": "11.8 (build 356)",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v11.8-build-356-356/viethub-11.8-build-356-356.apk",
-      "sha256": "ea2052cf5584bbb8d19b11ceaeb64e9342cf54f7936cd90d84dc28e438edf7cc",
-      "notes": "- Giảm dung lượng gói: đổi 4 ảnh sang WebP, nén zip mức cao nhất."
+      "versionCode": 357,
+      "versionName": "11.9 (build 357)",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v11.9-build-357-357/viethub-11.9-build-357-357.apk",
+      "sha256": "7e55c30df9556514fd08fd91b5ec7ff1083c42eed110be4c9b2cf09f0189b82e",
+      "notes": "- Sửa lỗi: mở app không còn làm thông báo tin chưa đọc cũ nổi lại."
     }
   ]
 }
