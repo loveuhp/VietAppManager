@@ -54,11 +54,11 @@
       "id": "viethub",
       "name": "VietHub by HuyArs",
       "package": "com.vikey.hub",
-      "versionCode": 360,
-      "versionName": "11.12 (build 360)",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v11.12-build-360-360/viethub-11.12-build-360-360.apk",
-      "sha256": "40c59761cf48240d5717da7cdd03a5e153a962d256fd7c219e7fbe60bc72dfa5",
-      "notes": "- Sửa lỗi bóng đá khi dùng nguồn dự phòng: CLB bị lặp, mất sao yêu thích, mất phong độ."
+      "versionCode": 361,
+      "versionName": "11.13 (build 361)",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v11.13-build-361-361/viethub-11.13-build-361-361.apk",
+      "sha256": "1b94e1cda3cedb7471480ef0b00a7b6be0e03af53fc0c5d974a5fb8e096d108c",
+      "notes": "- Bóng đá: thống nhất quy tắc nguồn (Lịch, BXH ưu tiên football-data; nguồn đã tắt không được gọi), hiện tên nguồn và giờ cập nhật."
     }
   ]
 }
