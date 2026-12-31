@@ -54,11 +54,11 @@
       "id": "viethub",
       "name": "VietHub by HuyArs",
       "package": "com.vikey.hub",
-      "versionCode": 354,
-      "versionName": "11.6 (build 354)",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v11.6-build-354-354/viethub-11.6-build-354-354.apk",
-      "sha256": "3f05786451e5fa8dbdb7105b9ef5ac6115d5f3d9bbb959225ebbc3679e1279bd",
-      "notes": "- Cửa sổ Đội hình: sân kéo dài kín khung, cầu thủ to hơn."
+      "versionCode": 356,
+      "versionName": "11.8 (build 356)",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v11.8-build-356-356/viethub-11.8-build-356-356.apk",
+      "sha256": "ea2052cf5584bbb8d19b11ceaeb64e9342cf54f7936cd90d84dc28e438edf7cc",
+      "notes": "- Giảm dung lượng gói: đổi 4 ảnh sang WebP, nén zip mức cao nhất."
     }
   ]
 }
