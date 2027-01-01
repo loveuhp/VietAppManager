@@ -41,16 +41,6 @@
       "notes": "- Lịch tháng thấp hơn để thấy được thanh công cụ phía dưới."
     },
     {
-      "id": "viethub",
-      "name": "VietHub by HuyArs",
-      "package": "com.vikey.hub",
-      "versionCode": 361,
-      "versionName": "11.13 (build 361)",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v11.13-build-361-361/viethub-11.13-build-361-361.apk",
-      "sha256": "1b94e1cda3cedb7471480ef0b00a7b6be0e03af53fc0c5d974a5fb8e096d108c",
-      "notes": "- Bóng đá: thống nhất quy tắc nguồn (Lịch, BXH ưu tiên football-data; nguồn đã tắt không được gọi), hiện tên nguồn và giờ cập nhật."
-    },
-    {
       "id": "vietkey",
       "name": "VietKey by HuyArs",
       "package": "com.vikey.keyboard",
@@ -59,6 +49,16 @@
       "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietkey-v4.2-build-171-171/vietkey-4.2-build-171-171.apk",
       "sha256": "fc0cab48f3aea0d5ebe86f5836d2fadaec4636e5b82e7aaac84b0889235fc04d",
       "notes": "VietKey · build 171\n- Trả góp: ô Tên xe mặc định viết hoa, thu gọn bằng ô Giá xe; bàn số cao hơn.\n\n---\nBản dựng tự động: build 171, commit 7ff7271."
+    },
+    {
+      "id": "viethub",
+      "name": "VietHub by HuyArs",
+      "package": "com.vikey.hub",
+      "versionCode": 362,
+      "versionName": "11.14 (build 362)",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v11.14-build-362-362/viethub-11.14-build-362-362.apk",
+      "sha256": "90e8adef5632e361ddf6d8f2fadcf4921613e14d7f71c993df6bf8625c765b0c",
+      "notes": "- Xem Excel: sửa lệch cột khi tệp có cột / dòng ẩn nằm trong ô gộp, đúng bố cục như tệp gốc.\n- Xem Excel: hiện được đến 200 cột (trước chỉ 60), sửa tên cột sau AZ (BA, BB…)."
     }
   ]
 }
