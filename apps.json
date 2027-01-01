@@ -54,11 +54,11 @@
       "id": "viethub",
       "name": "VietHub by HuyArs",
       "package": "com.vikey.hub",
-      "versionCode": 362,
-      "versionName": "11.14 (build 362)",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v11.14-build-362-362/viethub-11.14-build-362-362.apk",
-      "sha256": "90e8adef5632e361ddf6d8f2fadcf4921613e14d7f71c993df6bf8625c765b0c",
-      "notes": "- Xem Excel: sửa lệch cột khi tệp có cột / dòng ẩn nằm trong ô gộp, đúng bố cục như tệp gốc.\n- Xem Excel: hiện được đến 200 cột (trước chỉ 60), sửa tên cột sau AZ (BA, BB…)."
+      "versionCode": 363,
+      "versionName": "11.15 (build 363)",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/viethub-v11.15-build-363-363/viethub-11.15-build-363-363.apk",
+      "sha256": "0f0b2fe4da5edc60b23677611a00070f14e60806c5ac29fd0d93e2891b0a82b7",
+      "notes": "- Bóng đá > BXH: màn ngang, máy gập, tablet mở rộng khung và hiện đủ cột (bàn thắng, bàn thua, hiệu số) cho mọi giải; Ngoại hạng Anh, C1 và các giải dùng football-data có thêm 5 trận gần nhất."
     }
   ]
 }
