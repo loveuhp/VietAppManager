@@ -54,11 +54,11 @@
       "id": "vietkey",
       "name": "VietKey by HuyArs",
       "package": "com.vikey.keyboard",
-      "versionCode": 170,
-      "versionName": "4.1 (build 170)",
-      "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietkey-v4.1-build-170-170/vietkey-4.1-build-170-170.apk",
-      "sha256": "d887aaf67e90f3d405bd33c74614fb267d6cb1179565bfce9e42498392ea0ec0",
-      "notes": "VietKey · build 170\n- Thanh công cụ mặc định xổ hết các tiện ích; bấm ⊞ để thu lại.\n- Trả góp: thêm ô Tên xe và ô Tư vấn (tên, số điện thoại; được ghi nhớ).\n- Trả góp: nút \"Xuất ảnh gửi\" tạo ảnh bảng tạm tính có lịch trả theo năm, gửi thẳng vào khung chat hoặc qua bảng Chia sẻ, lưu vào Pictures/VietKey.\n\n---\nBản dựng tự động: build 170, commit 07c9398."
+      "versionCode": 171,
+      "versionName": "4.2 (build 171)",
+      "url": "https://github.com/loveuhp/VietAppManager/releases/download/vietkey-v4.2-build-171-171/vietkey-4.2-build-171-171.apk",
+      "sha256": "fc0cab48f3aea0d5ebe86f5836d2fadaec4636e5b82e7aaac84b0889235fc04d",
+      "notes": "VietKey · build 171\n- Trả góp: ô Tên xe mặc định viết hoa, thu gọn bằng ô Giá xe; bàn số cao hơn.\n\n---\nBản dựng tự động: build 171, commit 7ff7271."
     }
   ]
 }
